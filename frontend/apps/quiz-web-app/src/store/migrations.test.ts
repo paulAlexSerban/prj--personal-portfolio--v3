@@ -88,7 +88,7 @@ describe("migratePersistedState", () => {
           ...createCardState("post--q4", "post"),
           cardType: "review" as const,
           interval: 180,
-          dueDate: "2026-12-01",
+          dueDate: addDaysISO(studyToday, 180),
         },
       },
     };
