@@ -1,0 +1,537 @@
+{
+  "category": "ai-engineering",
+  "label": "AI Engineering",
+  "fetchedAt": "2026-12-29T14:01:52.253Z",
+  "items": [
+    {
+      "slug": "bc65587780a40f677f2a28ae",
+      "guid": "https://lilianweng.github.io/posts/2026-07-04-harness/",
+      "title": "Harness Engineering for Self-Improvement",
+      "link": "https://lilianweng.github.io/posts/2026-07-04-harness/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965), where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “recu…",
+      "publishedAt": "2026-07-04T00:00:00.000Z"
+    },
+    {
+      "slug": "d01eba4a302808d5277dda6a",
+      "guid": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
+      "title": "Scaling Laws, Carefully",
+      "link": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straigh…",
+      "publishedAt": "2026-06-24T00:00:00.000Z"
+    },
+    {
+      "slug": "ebb155c1ad2cd8bb64068a32",
+      "guid": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+      "title": "Why We Think",
+      "link": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post. Test time compute (Graves et al. 2016, Ling, et al. 2017, Cobbe et al. 2021) and Chain-of-thought (CoT) (Wei et al. 2022, Nye et al. 2021), have led to significant improvements in…",
+      "publishedAt": "2025-05-01T00:00:00.000Z"
+    },
+    {
+      "slug": "570615e019d1cc7409135276",
+      "guid": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+      "title": "Reward Hacking in Reinforcement Learning",
+      "link": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards, without genuinely learning or completing the intended task. Reward hacking exists because RL environments are often imperfect, and it is f…",
+      "publishedAt": "2024-11-28T00:00:00.000Z"
+    },
+    {
+      "slug": "d342305e68818550acc267bc",
+      "guid": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+      "title": "Extrinsic Hallucinations in LLMs",
+      "link": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content. As a term, hallucination has been somewhat generalized to cases when the model makes mistakes. Here, I would like to narrow down the proble…",
+      "publishedAt": "2024-07-07T00:00:00.000Z"
+    },
+    {
+      "slug": "001c923ae8027edfbd635800",
+      "guid": "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/",
+      "title": "Diffusion Models for Video Generation",
+      "link": "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "Diffusion models have demonstrated strong results on image synthesis in past years. Now the research community has started working on a harder task—using it for video generation. The task itself is a superset of the image case, since an image is a video of 1 frame, and it is muc…",
+      "publishedAt": "2024-04-12T00:00:00.000Z"
+    },
+    {
+      "slug": "fe9d3bc7a1c8514af40106de",
+      "guid": "https://lilianweng.github.io/posts/2024-02-05-human-data-quality/",
+      "title": "Thinking about High-Quality Human Data",
+      "link": "https://lilianweng.github.io/posts/2024-02-05-human-data-quality/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Special thank you to Ian Kivlichan for many useful pointers (E.g. the 100+ year old Nature paper “Vox populi”) and nice feedback. 🙏 ] High-quality data is the fuel for modern data deep learning model training. Most of the task-specific labeled data comes from human annotation,…",
+      "publishedAt": "2024-02-05T00:00:00.000Z"
+    },
+    {
+      "slug": "3092873dd67884e15d04f5cb",
+      "guid": "https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/",
+      "title": "Adversarial Attacks on LLMs",
+      "link": "https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "The use of large language models in the real world has strongly accelerated by the launch of ChatGPT. We (including my team at OpenAI, shoutout to them) have invested a lot of effort to build default safe behavior into the model during the alignment process (e.g. via RLHF). Howe…",
+      "publishedAt": "2023-10-25T00:00:00.000Z"
+    },
+    {
+      "slug": "19472db6d6f483d547526a2a",
+      "guid": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+      "title": "LLM Powered Autonomous Agents",
+      "link": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "Building agents with LLM (large language model) as its core controller is a cool concept. Several proof-of-concepts demos, such as AutoGPT, GPT-Engineer and BabyAGI, serve as inspiring examples. The potentiality of LLM extends beyond generating well-written copies, stories, essa…",
+      "publishedAt": "2023-06-23T00:00:00.000Z"
+    },
+    {
+      "slug": "f9519c51d5d4feb4912d90dc",
+      "guid": "https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/",
+      "title": "Prompt Engineering",
+      "link": "https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "Prompt Engineering, also known as In-Context Prompting, refers to methods for how to communicate with LLM to steer its behavior for desired outcomes without updating the model weights. It is an empirical science and the effect of prompt engineering methods can vary a lot among m…",
+      "publishedAt": "2023-03-15T00:00:00.000Z"
+    },
+    {
+      "slug": "99f4c939175460a007b65374",
+      "guid": "https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/",
+      "title": "The Transformer Family Version 2.0",
+      "link": "https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "Many new Transformer architecture improvements have been proposed since my last post on “The Transformer Family” about three years ago. Here I did a big refactoring and enrichment of that 2020 post — restructure the hierarchy of sections and improve many sections with more recen…",
+      "publishedAt": "2023-01-27T00:00:00.000Z"
+    },
+    {
+      "slug": "c85764b55ce65353721c55c0",
+      "guid": "https://lilianweng.github.io/posts/2023-01-10-inference-optimization/",
+      "title": "Large Transformer Model Inference Optimization",
+      "link": "https://lilianweng.github.io/posts/2023-01-10-inference-optimization/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2023-01-24: add a small section on Distillation.] Large transformer models are mainstream nowadays, creating SoTA results for a variety of tasks. They are powerful but very expensive to train and use. The extremely high inference cost, in both time and memory, is a b…",
+      "publishedAt": "2023-01-10T17:00:00.000Z"
+    },
+    {
+      "slug": "e7adf90ab336d57958204459",
+      "guid": "https://lilianweng.github.io/posts/2022-09-08-ntk/",
+      "title": "Some Math behind Neural Tangent Kernel",
+      "link": "https://lilianweng.github.io/posts/2022-09-08-ntk/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "Neural networks are well known to be over-parameterized and can often easily fit data with near-zero training loss with decent generalization performance on test dataset. Although all these parameters are initialized at random, the optimization process can consistently lead to s…",
+      "publishedAt": "2022-09-08T17:00:00.000Z"
+    },
+    {
+      "slug": "4542ec16645eb1b483cb56d4",
+      "guid": "https://lilianweng.github.io/posts/2022-06-09-vlm/",
+      "title": "Generalized Visual Language Models",
+      "link": "https://lilianweng.github.io/posts/2022-06-09-vlm/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "Processing images to generate text, such as image captioning and visual question-answering, has been studied for years. Traditionally such systems rely on an object detection network as a vision encoder to capture visual features and then produce text via a text decoder. Given a…",
+      "publishedAt": "2022-06-09T22:10:30.000Z"
+    },
+    {
+      "slug": "caf69956cb5cfd00e2de2eca",
+      "guid": "https://lilianweng.github.io/posts/2022-04-15-data-gen/",
+      "title": "Learning with not Enough Data Part 3: Data Generation",
+      "link": "https://lilianweng.github.io/posts/2022-04-15-data-gen/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "Here comes the Part 3 on learning with not enough data (Previous: Part 1 and Part 2). Let’s consider two approaches for generating synthetic data for training. Augmented data. Given a set of existing training samples, we can apply a variety of augmentation, distortion and transf…",
+      "publishedAt": "2022-04-15T22:10:30.000Z"
+    },
+    {
+      "slug": "d2f5acee51aa81de88849d89",
+      "guid": "https://lilianweng.github.io/posts/2022-02-20-active-learning/",
+      "title": "Learning with not Enough Data Part 2: Active Learning",
+      "link": "https://lilianweng.github.io/posts/2022-02-20-active-learning/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "This is part 2 of what to do when facing a limited amount of labeled data for supervised learning tasks. This time we will get some amount of human labeling work involved, but within a budget limit, and therefore we need to be smart when selecting which samples to label.",
+      "publishedAt": "2022-02-20T00:00:00.000Z"
+    },
+    {
+      "slug": "74bca82addbb696cd3979eb2",
+      "guid": "https://lilianweng.github.io/posts/2021-12-05-semi-supervised/",
+      "title": "Learning with not Enough Data Part 1: Semi-Supervised Learning",
+      "link": "https://lilianweng.github.io/posts/2021-12-05-semi-supervised/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "When facing a limited amount of labeled data for supervised learning tasks, four approaches are commonly discussed.",
+      "publishedAt": "2021-12-05T00:00:00.000Z"
+    },
+    {
+      "slug": "30b6e9434771c5fcef0ef3e1",
+      "guid": "https://lilianweng.github.io/posts/2021-09-25-train-large/",
+      "title": "How to Train Really Large Models on Many GPUs?",
+      "link": "https://lilianweng.github.io/posts/2021-09-25-train-large/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2022-03-13: add expert choice routing.] [Updated on 2022-06-10]: Greg and I wrote a shorted and upgraded version of this post, published on OpenAI Blog: “Techniques for Training Large Neural Networks”",
+      "publishedAt": "2021-09-24T00:00:00.000Z"
+    },
+    {
+      "slug": "2c863d90fb165ef5161e3a64",
+      "guid": "https://lilianweng.github.io/posts/2021-07-11-diffusion-models/",
+      "title": "What are Diffusion Models?",
+      "link": "https://lilianweng.github.io/posts/2021-07-11-diffusion-models/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2021-09-19: Highly recommend this blog post on score-based generative modeling by Yang Song (author of several key papers in the references)]. [Updated on 2022-08-27: Added classifier-free guidance, GLIDE, unCLIP and Imagen. [Updated on 2022-08-31: Added latent diffu…",
+      "publishedAt": "2021-07-11T00:00:00.000Z"
+    },
+    {
+      "slug": "0322612d07df5f51284a3c5e",
+      "guid": "https://lilianweng.github.io/posts/2021-05-31-contrastive/",
+      "title": "Contrastive Representation Learning",
+      "link": "https://lilianweng.github.io/posts/2021-05-31-contrastive/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "The goal of contrastive representation learning is to learn such an embedding space in which similar sample pairs stay close to each other while dissimilar ones are far apart. Contrastive learning can be applied to both supervised and unsupervised settings. When working with uns…",
+      "publishedAt": "2021-05-31T00:00:00.000Z"
+    },
+    {
+      "slug": "6db30f6894814aa03f697b0d",
+      "guid": "https://lilianweng.github.io/posts/2021-03-21-lm-toxicity/",
+      "title": "Reducing Toxicity in Language Models",
+      "link": "https://lilianweng.github.io/posts/2021-03-21-lm-toxicity/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "Large pretrained language models are trained over a sizable collection of online data. They unavoidably acquire certain toxic behavior and biases from the Internet. Pretrained language models are very powerful and have shown great success in many NLP tasks. However, to safely de…",
+      "publishedAt": "2021-03-21T00:00:00.000Z"
+    },
+    {
+      "slug": "e0f94ec28ad1524af52dd519",
+      "guid": "https://lilianweng.github.io/posts/2021-01-02-controllable-text-generation/",
+      "title": "Controllable Neural Text Generation",
+      "link": "https://lilianweng.github.io/posts/2021-01-02-controllable-text-generation/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2021-02-01: Updated to version 2.0 with several work added and many typos fixed.] [Updated on 2021-05-26: Add P-tuning and Prompt Tuning in the “prompt design” section.] [Updated on 2021-09-19: Add “unlikelihood training”.]",
+      "publishedAt": "2021-01-02T00:00:00.000Z"
+    },
+    {
+      "slug": "755e367caba0c679040ab4b6",
+      "guid": "https://lilianweng.github.io/posts/2020-10-29-odqa/",
+      "title": "How to Build an Open-Domain Question Answering System?",
+      "link": "https://lilianweng.github.io/posts/2020-10-29-odqa/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2020-11-12: add an example on closed-book factual QA using OpenAI API (beta). A model that can answer any question with regard to factual knowledge can lead to many useful and practical applications, such as working as a chatbot or an AI assistant🤖. In this post, we…",
+      "publishedAt": "2020-10-29T00:00:00.000Z"
+    },
+    {
+      "slug": "878d50dab98b4b51cc5cebb1",
+      "guid": "https://lilianweng.github.io/posts/2020-08-06-nas/",
+      "title": "Neural Architecture Search",
+      "link": "https://lilianweng.github.io/posts/2020-08-06-nas/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "Although most popular and successful model architectures are designed by human experts, it doesn’t mean we have explored the entire network architecture space and settled down with the best option. We would have a better chance to find the optimal solution if we adopt a systemat…",
+      "publishedAt": "2020-08-06T00:00:00.000Z"
+    },
+    {
+      "slug": "b48fce1efd05187269e6a905",
+      "guid": "https://lilianweng.github.io/posts/2020-06-07-exploration-drl/",
+      "title": "Exploration Strategies in Deep Reinforcement Learning",
+      "link": "https://lilianweng.github.io/posts/2020-06-07-exploration-drl/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2020-06-17: Add “exploration via disagreement” in the “Forward Dynamics” section. Exploitation versus exploration is a critical topic in Reinforcement Learning. We’d like the RL agent to find the best solution as fast as possible. However, in the meantime, committing…",
+      "publishedAt": "2020-06-07T00:00:00.000Z"
+    },
+    {
+      "slug": "827224e799e103f1e0f7f41d",
+      "guid": "https://lilianweng.github.io/posts/2020-04-07-the-transformer-family/",
+      "title": "The Transformer Family",
+      "link": "https://lilianweng.github.io/posts/2020-04-07-the-transformer-family/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2023-01-27: After almost three years, I did a big refactoring update of this post to incorporate a bunch of new Transformer models since 2020. The enhanced version of this post is here: The Transformer Family Version 2.0. Please refer to that post on this topic.]",
+      "publishedAt": "2020-04-07T00:00:00.000Z"
+    },
+    {
+      "slug": "788a1d1b274cec73d6010b98",
+      "guid": "https://lilianweng.github.io/posts/2020-01-29-curriculum-rl/",
+      "title": "Curriculum for Reinforcement Learning",
+      "link": "https://lilianweng.github.io/posts/2020-01-29-curriculum-rl/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2020-02-03: mentioning PCG in the “Task-Specific Curriculum” section. [Updated on 2020-02-04: Add a new “curriculum through distillation” section.",
+      "publishedAt": "2020-01-29T00:00:00.000Z"
+    },
+    {
+      "slug": "61967ef293614fa666351516",
+      "guid": "https://lilianweng.github.io/posts/2019-11-10-self-supervised/",
+      "title": "Self-Supervised Representation Learning",
+      "link": "https://lilianweng.github.io/posts/2019-11-10-self-supervised/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2020-01-09: add a new section on Contrastive Predictive Coding]. [Updated on 2020-04-13: add a “Momentum Contrast” section on MoCo, SimCLR and CURL.] [Updated on 2020-07-08: add a “Bisimulation” section on DeepMDP and DBC.] [Updated on 2020-09-12: add MoCo V2 and BYO…",
+      "publishedAt": "2019-11-10T00:00:00.000Z"
+    },
+    {
+      "slug": "9bc8cee33939058ef446eb5e",
+      "guid": "https://lilianweng.github.io/posts/2019-09-05-evolution-strategies/",
+      "title": "Evolution Strategies",
+      "link": "https://lilianweng.github.io/posts/2019-09-05-evolution-strategies/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "Stochastic gradient descent is a universal choice for optimizing deep learning models. However, it is not the only option. With black-box optimization algorithms, you can evaluate a target function $f(x): \\mathbb{R}^n \\to \\mathbb{R}$, even when you don’t know the precise analyti…",
+      "publishedAt": "2019-09-05T00:00:00.000Z"
+    },
+    {
+      "slug": "e770cc6a0f63aaa24286f68c",
+      "guid": "https://lilianweng.github.io/posts/2019-06-23-meta-rl/",
+      "title": "Meta Reinforcement Learning",
+      "link": "https://lilianweng.github.io/posts/2019-06-23-meta-rl/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "In my earlier post on meta-learning, the problem is mainly defined in the context of few-shot classification. Here I would like to explore more into cases when we try to “meta-learn” Reinforcement Learning (RL) tasks by developing an agent that can solve unseen tasks fast and ef…",
+      "publishedAt": "2019-06-23T00:00:00.000Z"
+    },
+    {
+      "slug": "e7cc4652c4afc9c11bf92f9d",
+      "guid": "https://lilianweng.github.io/posts/2019-05-05-domain-randomization/",
+      "title": "Domain Randomization for Sim2Real Transfer",
+      "link": "https://lilianweng.github.io/posts/2019-05-05-domain-randomization/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "In Robotics, one of the hardest problems is how to make your model transfer to the real world. Due to the sample inefficiency of deep RL algorithms and the cost of data collection on real robots, we often need to train models in a simulator which theoretically provides an infini…",
+      "publishedAt": "2019-05-05T00:00:00.000Z"
+    },
+    {
+      "slug": "d7b5757500c36b37154aa8eb",
+      "guid": "https://lilianweng.github.io/posts/2019-03-14-overfit/",
+      "title": "Are Deep Neural Networks Dramatically Overfitted?",
+      "link": "https://lilianweng.github.io/posts/2019-03-14-overfit/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2019-05-27: add the section on Lottery Ticket Hypothesis.] If you are like me, entering into the field of deep learning with experience in traditional machine learning, you may often ponder over this question: Since a typical deep neural network has so many parameter…",
+      "publishedAt": "2019-03-14T00:00:00.000Z"
+    },
+    {
+      "slug": "98f025266fe083b5aa56934d",
+      "guid": "https://lilianweng.github.io/posts/2019-01-31-lm/",
+      "title": "Generalized Language Models",
+      "link": "https://lilianweng.github.io/posts/2019-01-31-lm/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2019-02-14: add ULMFiT and GPT-2.] [Updated on 2020-02-29: add ALBERT.] [Updated on 2020-10-25: add RoBERTa.] [Updated on 2020-12-13: add T5.] [Updated on 2020-12-30: add GPT-3.] [Updated on 2021-11-13: add XLNet, BART and ELECTRA; Also updated the Summary section.] …",
+      "publishedAt": "2019-01-31T00:00:00.000Z"
+    },
+    {
+      "slug": "42584a00573758a53824d739",
+      "guid": "https://lilianweng.github.io/posts/2018-12-27-object-recognition-part-4/",
+      "title": "Object Detection Part 4: Fast Detection Models",
+      "link": "https://lilianweng.github.io/posts/2018-12-27-object-recognition-part-4/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "In Part 3, we have reviewed models in the R-CNN family. All of them are region-based object detection algorithms. They can achieve high accuracy but could be too slow for certain applications such as autonomous driving. In Part 4, we only focus on fast object detection models, i…",
+      "publishedAt": "2018-12-27T00:00:00.000Z"
+    },
+    {
+      "slug": "3d08c3e2cf07a50c284b1669",
+      "guid": "https://lilianweng.github.io/posts/2018-11-30-meta-learning/",
+      "title": "Meta-Learning: Learning to Learn Fast",
+      "link": "https://lilianweng.github.io/posts/2018-11-30-meta-learning/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2019-10-01: thanks to Tianhao, we have this post translated in Chinese!]",
+      "publishedAt": "2018-11-30T00:00:00.000Z"
+    },
+    {
+      "slug": "0131ab3df6b3801717f6f765",
+      "guid": "https://lilianweng.github.io/posts/2018-10-13-flow-models/",
+      "title": "Flow-based Deep Generative Models",
+      "link": "https://lilianweng.github.io/posts/2018-10-13-flow-models/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "So far, I’ve written about two types of generative models, GAN and VAE. Neither of them explicitly learns the probability density function of real data, $p(\\mathbf{x})$ (where $\\mathbf{x} \\in \\mathcal{D}$) — because it is really hard! Taking the generative model with latent vari…",
+      "publishedAt": "2018-10-13T00:00:00.000Z"
+    },
+    {
+      "slug": "8804f3f0e1a2da8b46c4cd1a",
+      "guid": "https://lilianweng.github.io/posts/2018-08-12-vae/",
+      "title": "From Autoencoder to Beta-VAE",
+      "link": "https://lilianweng.github.io/posts/2018-08-12-vae/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2019-07-18: add a section on VQ-VAE & VQ-VAE-2.] [Updated on 2019-07-26: add a section on TD-VAE.] Autocoder is invented to reconstruct high-dimensional data using a neural network model with a narrow bottleneck layer in the middle (oops, this is probably not true fo…",
+      "publishedAt": "2018-08-12T00:00:00.000Z"
+    },
+    {
+      "slug": "7ed03d41ab2c6b4d90918e1c",
+      "guid": "https://lilianweng.github.io/posts/2018-06-24-attention/",
+      "title": "Attention? Attention!",
+      "link": "https://lilianweng.github.io/posts/2018-06-24-attention/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2018-10-28: Add Pointer Network and the link to my implementation of Transformer.] [Updated on 2018-11-06: Add a link to the implementation of Transformer model.] [Updated on 2018-11-18: Add Neural Turing Machines.] [Updated on 2019-07-18: Correct the mistake on usin…",
+      "publishedAt": "2018-06-24T00:00:00.000Z"
+    },
+    {
+      "slug": "36f1aa71740c04a52d25b921",
+      "guid": "https://lilianweng.github.io/posts/2018-05-05-drl-implementation/",
+      "title": "Implementing Deep Reinforcement Learning Models with Tensorflow + OpenAI Gym",
+      "link": "https://lilianweng.github.io/posts/2018-05-05-drl-implementation/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "The full implementation is available in lilianweng/deep-reinforcement-learning-gym In the previous two posts, I have introduced the algorithms of many deep reinforcement learning models. Now it is the time to get our hands dirty and practice how to implement the models in the wi…",
+      "publishedAt": "2018-05-05T00:00:00.000Z"
+    },
+    {
+      "slug": "ffba49f79f0eef15a9259f22",
+      "guid": "https://lilianweng.github.io/posts/2018-04-08-policy-gradient/",
+      "title": "Policy Gradient Algorithms",
+      "link": "https://lilianweng.github.io/posts/2018-04-08-policy-gradient/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2018-06-30: add two new policy gradient methods, SAC and D4PG.] [Updated on 2018-09-30: add a new policy gradient method, TD3.] [Updated on 2019-02-09: add SAC with automatically adjusted temperature]. [Updated on 2019-06-26: Thanks to Chanseok, we have a version of …",
+      "publishedAt": "2018-04-08T00:00:00.000Z"
+    },
+    {
+      "slug": "3966b026c35e1e97e15a1e17",
+      "guid": "https://lilianweng.github.io/posts/2018-02-19-rl-overview/",
+      "title": "A (Long) Peek into Reinforcement Learning",
+      "link": "https://lilianweng.github.io/posts/2018-02-19-rl-overview/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2020-09-03: Updated the algorithm of SARSA and Q-learning so that the difference is more pronounced. [Updated on 2021-09-19: Thanks to 爱吃猫的鱼, we have this post in Chinese].",
+      "publishedAt": "2018-02-19T00:00:00.000Z"
+    },
+    {
+      "slug": "d28ee743c76f5eaa3eb7b652",
+      "guid": "https://lilianweng.github.io/posts/2018-01-23-multi-armed-bandit/",
+      "title": "The Multi-Armed Bandit Problem and Its Solutions",
+      "link": "https://lilianweng.github.io/posts/2018-01-23-multi-armed-bandit/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "The algorithms are implemented for Bernoulli bandit in lilianweng/multi-armed-bandit. Exploitation vs Exploration The exploration vs exploitation dilemma exists in many aspects of our life. Say, your favorite restaurant is right around the corner. If you go there every day, you …",
+      "publishedAt": "2018-01-23T00:00:00.000Z"
+    },
+    {
+      "slug": "93da665e04c347feb57675af",
+      "guid": "https://lilianweng.github.io/posts/2017-12-31-object-recognition-part-3/",
+      "title": "Object Detection for Dummies Part 3: R-CNN Family",
+      "link": "https://lilianweng.github.io/posts/2017-12-31-object-recognition-part-3/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2018-12-20: Remove YOLO here. Part 4 will cover multiple fast object detection algorithms, including YOLO.] [Updated on 2018-12-27: Add bbox regression and tricks sections for R-CNN.] In the series of “Object Detection for Dummies”, we started with basic concepts in …",
+      "publishedAt": "2017-12-31T00:00:00.000Z"
+    },
+    {
+      "slug": "fd35ae042f354cb3c47def90",
+      "guid": "https://lilianweng.github.io/posts/2017-12-15-object-recognition-part-2/",
+      "title": "Object Detection for Dummies Part 2: CNN, DPM and Overfeat",
+      "link": "https://lilianweng.github.io/posts/2017-12-15-object-recognition-part-2/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "Part 1 of the “Object Detection for Dummies” series introduced: (1) the concept of image gradient vector and how HOG algorithm summarizes the information across all the gradient vectors in one image; (2) how the image segmentation algorithm works to detect regions that potential…",
+      "publishedAt": "2017-12-15T00:00:00.000Z"
+    },
+    {
+      "slug": "bc5c14725294dbccfbb024c6",
+      "guid": "https://lilianweng.github.io/posts/2017-10-29-object-recognition-part-1/",
+      "title": "Object Detection for Dummies Part 1: Gradient Vector, HOG, and SS",
+      "link": "https://lilianweng.github.io/posts/2017-10-29-object-recognition-part-1/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "I’ve never worked in the field of computer vision and has no idea how the magic could work when an autonomous car is configured to tell apart a stop sign from a pedestrian in a red hat. To motivate myself to look into the maths behind object recognition and detection algorithms,…",
+      "publishedAt": "2017-10-29T00:00:00.000Z"
+    },
+    {
+      "slug": "f7460f9330e723bf3e4f984e",
+      "guid": "https://lilianweng.github.io/posts/2017-10-15-word-embedding/",
+      "title": "Learning Word Embedding",
+      "link": "https://lilianweng.github.io/posts/2017-10-15-word-embedding/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "Human vocabulary comes in free text. In order to make a machine learning model understand and process the natural language, we need to transform the free-text words into numeric values. One of the simplest transformation approaches is to do a one-hot encoding in which each disti…",
+      "publishedAt": "2017-10-15T00:00:00.000Z"
+    },
+    {
+      "slug": "af2ac25733510357c46b941e",
+      "guid": "https://lilianweng.github.io/posts/2017-09-28-information-bottleneck/",
+      "title": "Anatomize Deep Learning with Information Theory",
+      "link": "https://lilianweng.github.io/posts/2017-09-28-information-bottleneck/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "Professor Naftali Tishby passed away in 2021. Hope the post can introduce his cool idea of information bottleneck to more people. Recently I watched the talk “Information Theory in Deep Learning” by Prof Naftali Tishby and found it very interesting. He presented how to apply the…",
+      "publishedAt": "2017-09-28T00:00:00.000Z"
+    },
+    {
+      "slug": "0adb702ae2c07335adbf5ec6",
+      "guid": "https://lilianweng.github.io/posts/2017-08-20-gan/",
+      "title": "From GAN to WGAN",
+      "link": "https://lilianweng.github.io/posts/2017-08-20-gan/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "[Updated on 2018-09-30: thanks to Yoonju, we have this post translated in Korean!] [Updated on 2019-04-18: this post is also available on arXiv.] Generative adversarial network (GAN) has shown great results in many generative tasks to replicate the real-world rich content such a…",
+      "publishedAt": "2017-08-20T00:00:00.000Z"
+    },
+    {
+      "slug": "3d720eba4a3d0629f950835e",
+      "guid": "https://lilianweng.github.io/posts/2017-08-01-interpretation/",
+      "title": "How to Explain the Prediction of a Machine Learning Model?",
+      "link": "https://lilianweng.github.io/posts/2017-08-01-interpretation/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "The machine learning models have started penetrating into critical areas like health care, justice systems, and financial industry. Thus to figure out how the models make the decisions and make sure the decisioning process is aligned with the ethnic requirements or legal regulat…",
+      "publishedAt": "2017-08-01T00:00:00.000Z"
+    },
+    {
+      "slug": "291d3e62ed3e6e136015bec6",
+      "guid": "https://lilianweng.github.io/posts/2017-07-22-stock-rnn-part-2/",
+      "title": "Predict Stock Prices Using RNN: Part 2",
+      "link": "https://lilianweng.github.io/posts/2017-07-22-stock-rnn-part-2/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "In the Part 2 tutorial, I would like to continue the topic on stock price prediction and to endow the recurrent neural network that I have built in Part 1 with the capability of responding to multiple stocks. In order to distinguish the patterns associated with different price s…",
+      "publishedAt": "2017-07-22T00:00:00.000Z"
+    },
+    {
+      "slug": "7e859cb1e36be69730a85095",
+      "guid": "https://lilianweng.github.io/posts/2017-07-08-stock-rnn-part-1/",
+      "title": "Predict Stock Prices Using RNN: Part 1",
+      "link": "https://lilianweng.github.io/posts/2017-07-08-stock-rnn-part-1/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "This is a tutorial for how to build a recurrent neural network using Tensorflow to predict stock market prices. The full working code is available in github.com/lilianweng/stock-rnn. If you don’t know what is recurrent neural network or LSTM cell, feel free to check my previous …",
+      "publishedAt": "2017-07-08T00:00:00.000Z"
+    },
+    {
+      "slug": "b1aa14adf7d8adb2ac0a4581",
+      "guid": "https://lilianweng.github.io/posts/2017-06-21-overview/",
+      "title": "An Overview of Deep Learning for Curious People",
+      "link": "https://lilianweng.github.io/posts/2017-06-21-overview/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "(The post was originated from my talk for WiMLDS x Fintech meetup hosted by Affirm.) I believe many of you have watched or heard of the games between AlphaGo and professional Go player Lee Sedol in 2016. Lee has the highest rank of nine dan and many world championships. No doubt…",
+      "publishedAt": "2017-06-21T00:00:00.000Z"
+    },
+    {
+      "slug": "2c2e3cab3bab82723068e76c",
+      "guid": "https://lilianweng.github.io/faq/",
+      "title": "FAQ",
+      "link": "https://lilianweng.github.io/faq/",
+      "source": "Lil'Log",
+      "sourceUrl": "https://lilianweng.github.io/index.xml",
+      "summary": "",
+      "publishedAt": "2001-01-01T00:00:00.000Z"
+    }
+  ]
+}
