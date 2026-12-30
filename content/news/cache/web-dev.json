@@ -1,127 +1,347 @@
 {
   "category": "web-dev",
   "label": "Web Development",
-  "fetchedAt": "2026-12-29T14:01:52.253Z",
+  "fetchedAt": "2026-12-30T13:14:20.102Z",
   "items": [
     {
-      "slug": "c1afa50aa050f3de85fe8f6b",
-      "guid": "https://dev.to/sheharyar_malik/i-sent-a-page-through-4-free-reader-services-two-told-the-site-my-ip-address-h2p",
-      "title": "I Sent a Page Through 4 Free Reader Services. Two Told the Site My IP Address",
-      "link": "https://dev.to/sheharyar_malik/i-sent-a-page-through-4-free-reader-services-two-told-the-site-my-ip-address-h2p",
+      "slug": "c7ff62d5b21a62fb96d5adc4",
+      "guid": "https://dev.to/mmontuori/confusedtcp-cve-2026-157840-14-years-of-dual-stack-linux-kernels-open-to-remote-panic-1fi5",
+      "title": "ConfusedTCP (CVE-2026-157840): 14 Years of Dual-Stack Linux Kernels Open to Remote Panic",
+      "link": "https://dev.to/mmontuori/confusedtcp-cve-2026-157840-14-years-of-dual-stack-linux-kernels-open-to-remote-panic-1fi5",
       "source": "DEV Community",
       "sourceUrl": "https://dev.to/rss",
-      "summary": "A reader service fetches a web page for you and hands back the text. AI agents use them, and when a site refuses an agent, the agent can ask one of these services for the page instead. My last test looked at what agents do after a refusal. This time I looked at the other side: w…",
-      "publishedAt": "2026-12-29T14:00:07.000Z"
+      "summary": "Originally published on pipeawk.com. If you run dual-stack Linux servers on an LTS kernel, there is no vendor kernel update to install today. On December 29, 2026, security researcher Juan Agustin Niccolini disclosed ConfusedTCP (CVE-2026-157840) on oss-security, a type confusio…",
+      "publishedAt": "2026-12-30T13:11:55.000Z"
     },
     {
-      "slug": "611717992ddfa0cc3e930c6c",
-      "guid": "https://dev.to/publora/six-platforms-six-post-ids-reading-client-analytics-through-one-api-34kb",
-      "title": "Six platforms, six post IDs: reading client analytics through one API",
-      "link": "https://dev.to/publora/six-platforms-six-post-ids-reading-client-analytics-through-one-api-34kb",
+      "slug": "1d62375afcb4cb0df5be5e3e",
+      "guid": "https://dev.to/boogios/how-to-plan-your-day-in-time-blocks-and-compare-it-with-what-really-happened-a-solo-developers-131",
+      "title": "How to Plan Your Day in Time Blocks and Compare It With What Really Happened (A Solo Developer's Checklist for Time-Blocking Planners)",
+      "link": "https://dev.to/boogios/how-to-plan-your-day-in-time-blocks-and-compare-it-with-what-really-happened-a-solo-developers-131",
       "source": "DEV Community",
       "sourceUrl": "https://dev.to/rss",
-      "summary": "If you run social accounts for clients, sooner or later someone asks for numbers: how did last week's Reel do, how many followers did the Bluesky account gain. Publora's Agency Workspaces now have analytics endpoints for that. They're mostly simple. The work is in the details: e…",
-      "publishedAt": "2026-12-29T14:00:05.000Z"
+      "summary": "Six questions to ask before you pick a time-block planner, plus an honest look at what my own app DayBlocks does and does not do. The best time-block planner puts the planned day and the real day on the same timeline: tasks in blocks, real start and end times, both timelines sid…",
+      "publishedAt": "2026-12-30T13:11:49.000Z"
     },
     {
-      "slug": "ed0b3b79389047be5ef0f18d",
-      "guid": "https://dev.to/echakiri/too-many-open-files-on-a-systemd-service-where-the-1024-comes-from-1dkf",
-      "title": "Too Many Open Files on a systemd Service: Where the 1024 Comes From",
-      "link": "https://dev.to/echakiri/too-many-open-files-on-a-systemd-service-where-the-1024-comes-from-1dkf",
+      "slug": "8653f29f74c57df6c6bdeaaf",
+      "guid": "https://dev.to/nyaco_ai/an-ai-website-kit-for-small-businesses-and-local-shops-made-by-a-working-web-designer-2hbo",
+      "title": "An AI Website Kit for Small Businesses and Local Shops, Made by a Working Web Designer",
+      "link": "https://dev.to/nyaco_ai/an-ai-website-kit-for-small-businesses-and-local-shops-made-by-a-working-web-designer-2hbo",
       "source": "DEV Community",
       "sourceUrl": "https://dev.to/rss",
-      "summary": "TL;DR systemd is the service manager that starts and supervises services on most Linux hosts, and every unit it starts runs with a per-process limit on open file descriptors. The first symptom is a log line that names the resource: the operation fails with EMFILE, shown to users…",
-      "publishedAt": "2026-12-29T14:00:02.000Z"
+      "summary": "Autopilot Site Kit: what it is, how it works, and what it won't do. The ideas and experiences here are mine. I wrote them down in Japanese, and the English was written with AI help. I build websites for small businesses in Japan. Lately I've made something new: a kit that lets s…",
+      "publishedAt": "2026-12-30T13:11:39.000Z"
     },
     {
-      "slug": "f953ede976417f67dbaa694e",
-      "guid": "https://dev.to/arin_prajapati_2f87797cb5/12000-saas-emails-cost-120-to-send-why-is-the-bill-2640-37mn",
-      "title": "12,000 SaaS Emails Cost $1.20 to Send. Why Is the Bill $26.40?",
-      "link": "https://dev.to/arin_prajapati_2f87797cb5/12000-saas-emails-cost-120-to-send-why-is-the-bill-2640-37mn",
+      "slug": "0841bbf52633f10e6bba668e",
+      "guid": "https://dev.to/agoreum/our-24-hour-price-charts-showed-the-last-24-hours-the-test-agreed-with-the-bug-4eh9",
+      "title": "Our \"24 hour\" price charts showed the last 2.4 hours. The test agreed with the bug",
+      "link": "https://dev.to/agoreum/our-24-hour-price-charts-showed-the-last-24-hours-the-test-agreed-with-the-bug-4eh9",
       "source": "DEV Community",
       "sourceUrl": "https://dev.to/rss",
-      "summary": "Three developers, two shared addresses and 12,000 receipts a month. Amazon SES charges $1.20 to send those receipts at its à-la-carte rate. With three flexible Google Workspace Starter seats, the monthly email bill comes to $26.40. Add one developer and the bill goes up $8.40. D…",
-      "publishedAt": "2026-12-29T14:00:01.000Z"
+      "summary": "We sell a small tool that charts a token's price on Base. You ask for 24 hours and you get 25 samples, one an hour. On December 27 we found that our \"24 hours\" were the last 2.4. If you have code that counts blocks to go back in time on Base, you may have the same bug. To read a…",
+      "publishedAt": "2026-12-30T13:11:35.000Z"
     },
     {
-      "slug": "b1083ea4fe9154d0ded1aa8a",
-      "guid": "https://dev.to/jdgamble555/using-firebase-on-the-edge-with-firebase-admin-edge-1jek",
-      "title": "Using Firebase on the Edge with firebase-admin-edge",
-      "link": "https://dev.to/jdgamble555/using-firebase-on-the-edge-with-firebase-admin-edge-1jek",
+      "slug": "b63c8e7eea50123e4205dd1f",
+      "guid": "https://dev.to/lelabtechnique/november-2026-data-breaches-166-million-accounts-added-to-have-i-been-pwned-including-137535-1jia",
+      "title": "November 2026 data breaches: 16.6 million accounts added to Have I Been Pwned, including 137,535 Decathlon customers",
+      "link": "https://dev.to/lelabtechnique/november-2026-data-breaches-166-million-accounts-added-to-have-i-been-pwned-including-137535-1jia",
       "source": "DEV Community",
       "sourceUrl": "https://dev.to/rss",
-      "summary": "Say you’re building a dashboard on Cloudflare Workers. Users need to sign in with That’s what I built firebase-admin-edge for. It’s a TypeScript library that fetch. You can keep your Runtime testing guide firebase-admin firebase-admin is Google’s official Node.js SDK. It gives y…",
-      "publishedAt": "2026-12-29T14:00:00.000Z"
+      "summary": "This article was first published in French: Fuites de données de novembre 2026 : 16,6 millions de comptes ajoutés à Have I Been Pwned, dont 137 535 clients de Decathlon. In November 2026, Have I Been Pwned, the public catalogue of data breaches, added 8 breaches totalling 16.6 m…",
+      "publishedAt": "2026-12-30T13:11:18.000Z"
     },
     {
-      "slug": "9e06011e6ad5c61a14091e71",
-      "guid": "https://dev.to/yeosu0107/i-merged-the-pr-why-doesnt-git-branch-merged-list-my-branch-klb",
-      "title": "I merged the PR. Why doesn't git branch --merged list my branch?",
-      "link": "https://dev.to/yeosu0107/i-merged-the-pr-why-doesnt-git-branch-merged-list-my-branch-klb",
+      "slug": "d79564172ba7cd6ac59ebdc5",
+      "guid": "https://dev.to/nyaco_ai/building-your-small-business-website-with-ai-heres-what-it-wont-do-unless-you-ask-4fga",
+      "title": "Building Your Small Business Website With AI? Here's What It Won't Do Unless You Ask",
+      "link": "https://dev.to/nyaco_ai/building-your-small-business-website-with-ai-heres-what-it-wont-do-unless-you-ask-4fga",
       "source": "DEV Community",
       "sourceUrl": "https://dev.to/rss",
-      "summary": "Every time I give an AI coding agent a task, I create a worktree for it. When the task is done, I delete the worktree. Here's what I see when I delete a worktree in ParalleLane. ParalleLane's Delete Worktree dialog. With these settings, feature/layer-effects stays around. If I'v…",
-      "publishedAt": "2026-12-29T14:00:00.000Z"
+      "summary": "A web professional in Japan on the gaps I keep finding in AI-made sites, and what to do about them. The ideas and experiences here are mine. I wrote them down in Japanese, and the English was written with AI help. I build websites for a living in Japan. Most of my clients are lo…",
+      "publishedAt": "2026-12-30T13:10:39.000Z"
     },
     {
-      "slug": "684cdcb2e95ad639d7944959",
-      "guid": "https://dev.to/fancy39_9841cbc02f99f729c/safari-draws-a-canvas-inside-an-svg-in-the-wrong-place-here-is-the-screenshot-and-the-detour-33jb",
-      "title": "Safari draws a canvas inside an SVG in the wrong place. Here is the screenshot, and the detour",
-      "link": "https://dev.to/fancy39_9841cbc02f99f729c/safari-draws-a-canvas-inside-an-svg-in-the-wrong-place-here-is-the-screenshot-and-the-detour-33jb",
+      "slug": "7d32b6347a54e3cdc3fd1917",
+      "guid": "https://dev.to/towneers/browser-game-music-with-no-audio-files-an-adaptive-engine-on-plain-web-audio-3aa9",
+      "title": "Browser game music with no audio files: an adaptive engine on plain Web Audio",
+      "link": "https://dev.to/towneers/browser-game-music-with-no-audio-files-an-adaptive-engine-on-plain-web-audio-3aa9",
       "source": "DEV Community",
       "sourceUrl": "https://dev.to/rss",
-      "summary": "I'll start with the picture, because it's a better bug report than anything I could write. WebKit, given the same code Chrome runs. The moving texture is too large, shifted up and left, and painted over the D-pad and the face buttons. That's a PS5 controller drawn in SVG. The or…",
-      "publishedAt": "2026-12-29T14:00:00.000Z"
+      "summary": "Disclosure: we build Towneers, a free multiplayer pixel-art city life sim that runs in the browser. It is in open alpha. This is a write-up of its music engine. The snippets come from the real code, simplified and with comments translated. Towneers has music for daytime, night, …",
+      "publishedAt": "2026-12-30T13:10:00.000Z"
     },
     {
-      "slug": "73cda788929358f4b3641721",
-      "guid": "https://dev.to/omqkhafi/how-do-i-bulk-load-data-into-postgres-quickly-and-safely-3dfi",
-      "title": "How do I bulk-load data into Postgres quickly and safely?",
-      "link": "https://dev.to/omqkhafi/how-do-i-bulk-load-data-into-postgres-quickly-and-safely-3dfi",
+      "slug": "71e509ab481b8d8ca99915f7",
+      "guid": "https://dev.to/voxahq/zapier-free-plan-limits-in-2026-what-100-tasks-really-buys-you-4k93",
+      "title": "Zapier Free Plan Limits in 2026: What 100 Tasks Really Buys You",
+      "link": "https://dev.to/voxahq/zapier-free-plan-limits-in-2026-what-100-tasks-really-buys-you-4k93",
       "source": "DEV Community",
       "sourceUrl": "https://dev.to/rss",
-      "summary": "Short answer. Don't send one INSERT per row. Each one is a round trip and its own commit: in this repro, 100,000 rows took 6.6 seconds that way and 0.3 seconds with COPY … FROM STDIN, on the same machine as the server, so with no network latency at all. COPY is also all or nothi…",
-      "publishedAt": "2026-12-29T14:00:00.000Z"
+      "summary": "Every automation journey starts with the same question, and it is rarely about features. It is about the bill. Zapier is the tool most people try first when they want two apps to talk to each other, and the Zapier Free Plan Limits decide very quickly whether that first experimen…",
+      "publishedAt": "2026-12-30T13:09:41.000Z"
     },
     {
-      "slug": "e178ced641849b0102e3db74",
-      "guid": "https://dev.to/backpropolis/tokenizers-from-characters-to-byte-level-bpe-3756",
-      "title": "Tokenizers: From Characters to Byte-Level BPE",
-      "link": "https://dev.to/backpropolis/tokenizers-from-characters-to-byte-level-bpe-3756",
+      "slug": "bf81ca6867a1426f387596ab",
+      "guid": "https://dev.to/quxndecshfjr/why-cutting-15-jira-seats-can-lower-an-annual-quote-by-2290-or-0-3agg",
+      "title": "Why cutting 15 Jira seats can lower an annual quote by $2,290 or $0",
+      "link": "https://dev.to/quxndecshfjr/why-cutting-15-jira-seats-can-lower-an-annual-quote-by-2290-or-0-3agg",
       "source": "DEV Community",
       "sourceUrl": "https://dev.to/rss",
-      "summary": "How raw text becomes the integer IDs a transformer actually reads A transformer never sees text. It sees integers. Tokenization is the layer that turns \"The CEO announced record earnings on Friday\" into a list of IDs the embedding table can look up, and turns the model's output …",
-      "publishedAt": "2026-12-29T14:00:00.000Z"
+      "summary": "Finance needs a number by Friday. You've found 15 Jira accounts worth reviewing before renewal. Someone has already divided the annual bill by the seat count and multiplied by 15. The result looks precise enough to put in a budget. Try a different calculation first. Price the re…",
+      "publishedAt": "2026-12-30T13:09:18.000Z"
     },
     {
-      "slug": "b5f7cd52cc6169429d52f899",
-      "guid": "https://dev.to/frantisek_gejdos_052e39f7/see-your-website-as-a-colour-blind-visitor-does-with-one-svg-filter-6b",
-      "title": "See your website as a colour-blind visitor does, with one SVG filter",
-      "link": "https://dev.to/frantisek_gejdos_052e39f7/see-your-website-as-a-colour-blind-visitor-does-with-one-svg-filter-6b",
+      "slug": "94ee7d2925a7ba25211ec20e",
+      "guid": "https://dev.to/vpsmakers/what-every-developer-should-know-about-managing-a-linux-server-165n",
+      "title": "What Every Developer Should Know About Managing a Linux Server",
+      "link": "https://dev.to/vpsmakers/what-every-developer-should-know-about-managing-a-linux-server-165n",
       "source": "DEV Community",
       "sourceUrl": "https://dev.to/rss",
-      "summary": "A red error message on a green button looks obvious until you see it the way roughly one man in twelve does. You can check that on your own site without a browser extension, because the browser already has the tool: an SVG colour matrix. Empathy Lens adds a small button to a pag…",
-      "publishedAt": "2026-12-29T14:00:00.000Z"
+      "summary": "As a developer, you will probably need to work with a Linux server at some point. Whether you're deploying a website or running an application on a VPS, knowing how to manage a server can make your work much easier than asking each action from ai. For managing and working with L…",
+      "publishedAt": "2026-12-30T13:09:12.000Z"
     },
     {
-      "slug": "2cd0aa7420056e3c5e51423e",
-      "guid": "https://dev.to/rinavrishan/5-react-native-questions-i-ask-senior-candidates-and-the-follow-ups-2026-part-4-tokens-d14",
-      "title": "5 React Native questions I ask senior candidates, and the follow-ups (2026, part 4: tokens, caching, releases, incidents)",
-      "link": "https://dev.to/rinavrishan/5-react-native-questions-i-ask-senior-candidates-and-the-follow-ups-2026-part-4-tokens-d14",
+      "slug": "055d86189c181c9766e1822b",
+      "guid": "https://dev.to/autobit/i-checked-6682-open-jobs-at-25-tech-companies-only-31-were-posted-in-the-last-30-days-45e",
+      "title": "I checked 6,682 open jobs at 25 tech companies. Only 31% were posted in the last 30 days.",
+      "link": "https://dev.to/autobit/i-checked-6682-open-jobs-at-25-tech-companies-only-31-were-posted-in-the-last-30-days-45e",
       "source": "DEV Community",
       "sourceUrl": "https://dev.to/rss",
-      "summary": "I've built React Native apps for ten years and now sit on the other side of the table running platform rounds. These are questions I actually use, and each answer ends with the follow-up I'd ask next. This is part 4 of 4. State, security, release and design: tokens in storage, s…",
-      "publishedAt": "2026-12-29T14:00:00.000Z"
+      "summary": "People often read a long careers page as a sign of growth. I wanted to see how well that holds up, so I checked the public Greenhouse job boards of 25 well-known tech companies on December 29, 2026. There were 6,682 open jobs in total. Only 31% had been published in the last 30 …",
+      "publishedAt": "2026-12-30T13:08:45.000Z"
     },
     {
-      "slug": "4c4397f3066503a7420a58ba",
-      "guid": "https://dev.to/robonito/playwright-cli-for-coding-agents-commands-skills-and-when-to-use-it-instead-of-mcp-2026-283l",
-      "title": "Playwright CLI for Coding Agents: Commands, Skills and When to Use It Instead of MCP (2026)",
-      "link": "https://dev.to/robonito/playwright-cli-for-coding-agents-commands-skills-and-when-to-use-it-instead-of-mcp-2026-283l",
+      "slug": "d47bd829390d728a5b402a40",
+      "guid": "https://dev.to/instarenewal/poisoned-plugin-notices-can-you-list-every-affected-client-site-in-10-minutes-3hcn",
+      "title": "Poisoned Plugin Notices: Can You List Every Affected Client Site in 10 Minutes?",
+      "link": "https://dev.to/instarenewal/poisoned-plugin-notices-can-you-list-every-affected-client-site-in-10-minutes-3hcn",
       "source": "DEV Community",
       "sourceUrl": "https://dev.to/rss",
-      "summary": "Coding agents can already drive a browser through Playwright MCP. So why did the Playwright team ship a second way to do it? Because MCP is expensive inside a coding agent. Every tool schema and every page snapshot sits in the model's context, and on a large codebase that contex…",
-      "publishedAt": "2026-12-29T14:00:00.000Z"
+      "summary": "A plugin shows a promotional notice. Your client’s administrator opens WordPress. A script hidden in that notice runs with the administrator’s session, and someone else now has a way into the site. This happened twice in December 2026, first through plugins from ExtendThemes and…",
+      "publishedAt": "2026-12-30T13:08:44.000Z"
+    },
+    {
+      "slug": "cc535d5c3ae3d6d1d86a7eb9",
+      "guid": "https://dzone.com/articles/3710835",
+      "title": "Testing A2A Agents With tamesu: Tasks, Delegations and Agents You Cannot Trust",
+      "link": "https://dzone.com/articles/testing-a2a-agents-with-tamesu",
+      "source": "DZone",
+      "sourceUrl": "https://feeds.dzone.com/home",
+      "summary": "Introduction An AI agent rarely works alone today. A support agent asks a billing agent for a refund. A travel agent asks an airline's agent for seats. The Agent2Agent protocol (A2A) is the open standard for these calls: an agent publishes a card that says what it can do, and ot…",
+      "publishedAt": "2026-12-30T13:00:01.000Z"
+    },
+    {
+      "slug": "7b0aa42cb8abd1377084371d",
+      "guid": "https://medium.com/p/c97699bec9fc",
+      "title": "One Year of FOMO",
+      "link": "https://itnext.io/one-year-of-fomo-c97699bec9fc?source=rss----5b301f10ddcd---4",
+      "source": "itnext",
+      "sourceUrl": "https://itnext.io/feed",
+      "summary": "",
+      "publishedAt": "2026-12-30T11:03:00.000Z"
+    },
+    {
+      "slug": "6bd037b52786e10a10343fb4",
+      "guid": "https://medium.com/p/7a5140ace18d",
+      "title": "Read first, write later: why MCP makes sense in OutSystems 11",
+      "link": "https://itnext.io/read-first-write-later-why-mcp-makes-sense-in-outsystems-11-7a5140ace18d?source=rss----5b301f10ddcd---4",
+      "source": "itnext",
+      "sourceUrl": "https://itnext.io/feed",
+      "summary": "",
+      "publishedAt": "2026-12-30T10:58:05.000Z"
+    },
+    {
+      "slug": "9b6e6573f33769b04b398d7d",
+      "guid": "https://medium.com/p/02a5935fce7a",
+      "title": "Programming languages don’t die, they change places",
+      "link": "https://itnext.io/programming-languages-dont-die-they-change-places-02a5935fce7a?source=rss----5b301f10ddcd---4",
+      "source": "itnext",
+      "sourceUrl": "https://itnext.io/feed",
+      "summary": "",
+      "publishedAt": "2026-12-30T10:57:07.000Z"
+    },
+    {
+      "slug": "f8da00d3935bcaee53581014",
+      "guid": "https://tympanus.net/codrops/?p=133865",
+      "title": "Tonami Komuro ’26: A Portfolio You Enter Through a Wall",
+      "link": "https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/",
+      "source": "Codrops",
+      "sourceUrl": "https://tympanus.net/codrops/feed/",
+      "summary": "A portfolio that opens up one wall at a time, with a dreamlike room that runs on Sapporo time.",
+      "publishedAt": "2026-12-30T08:17:55.000Z"
+    },
+    {
+      "slug": "f5e2849c554009ded2d605c3",
+      "guid": "https://www.sitepoint.com/best-press-release-distribution-services/",
+      "title": "Best Press Release Distribution Services for 2027: The Complete Guide to Modern, Legacy and Free Newswires",
+      "link": "https://www.sitepoint.com/best-press-release-distribution-services/?utm_source=rss",
+      "source": "SitePoint",
+      "sourceUrl": "https://www.sitepoint.com/sitepoint.rss",
+      "summary": "Compare 10 paid and 3 free press release distribution services for 2027 on outlets, pricing and AI search reporting, and see which suits your news. Best Press Release Distribution Services for 2027: The Complete Guide to Modern, Legacy and Free Newswires on SitePoint.",
+      "publishedAt": "2026-12-30T07:33:30.000Z"
+    },
+    {
+      "slug": "12fc8783c83217891985bee3",
+      "guid": "6b33423ff039c50001b39e70",
+      "title": "Claude Sonnet 5 vs Opus 4.8: When the Cheaper Model Made Sense",
+      "link": "https://kodekloud.com/blog/claude-sonnet-vs-opus/",
+      "source": "KodeKloud",
+      "sourceUrl": "https://kodekloud.com/blog/rss/",
+      "summary": "Claude Sonnet 5 vs Opus 4.8: how close the benchmarks were, what each model cost per task, and when to pick Sonnet over Opus for AI agents.",
+      "publishedAt": "2026-12-30T01:57:26.000Z"
+    },
+    {
+      "slug": "94c6205b58caa3df2c280fa0",
+      "guid": "https://www.darrenhorrocks.co.uk/bluetooth-keeps-disconnecting-linux-rtl8761bu-firmware/",
+      "title": "Bluetooth Keeps Disconnecting on Linux: How to Fix RTL8761BU Dongles Like the TP-Link UB500",
+      "link": "https://www.darrenhorrocks.co.uk/bluetooth-keeps-disconnecting-linux-rtl8761bu-firmware/",
+      "source": "Darren Horrocks",
+      "sourceUrl": "https://www.darrenhorrocks.co.uk/feed.xml",
+      "summary": "My Xbox Series X|S controller kept randomly disconnecting from Bluetooth on my Ubuntu PC while I was using it. It wasn’t going to sleep or out of range, and updating the controller’s own firmware made no difference. The cause was the firmware that Linux loads into my USB Bluetoo…",
+      "publishedAt": "2026-12-30T00:59:23.000Z"
+    },
+    {
+      "slug": "0b81603f9f5161c4ac9c2e5f",
+      "guid": "https://medium.com/p/7f5f7df68b7c",
+      "title": "Low-code isn’t dead. Its job has changed.",
+      "link": "https://itnext.io/low-code-isnt-dead-its-job-has-changed-7f5f7df68b7c?source=rss----5b301f10ddcd---4",
+      "source": "itnext",
+      "sourceUrl": "https://itnext.io/feed",
+      "summary": "",
+      "publishedAt": "2026-12-29T23:25:05.000Z"
+    },
+    {
+      "slug": "c7547ef04c51575258d387a2",
+      "guid": "https://dzone.com/articles/3716304",
+      "title": "Agentic Workflows in Java: Spring AI Agent vs LangChain4j Agentic (Part 1)",
+      "link": "https://dzone.com/articles/spring-ai-agent-langchain4j-part1",
+      "source": "DZone",
+      "sourceUrl": "https://feeds.dzone.com/home",
+      "summary": "This is Part 1 of a 4-Part series. In December 2026, the Spring team published Spring AI Agent 0.8.0, the first agent API of the Spring AI project. LangChain4j has offered an agent module (langchain4j-agentic) for several releases already. Java developers now have two libraries,…",
+      "publishedAt": "2026-12-29T20:00:01.000Z"
+    },
+    {
+      "slug": "e4a70d13f97db0051a38390a",
+      "guid": "https://dzone.com/articles/3713008",
+      "title": "Hosting Terraform Enterprise on AKS With Helm, PostgreSQL, and Redis",
+      "link": "https://dzone.com/articles/terraform-enterprise-aks-deployment",
+      "source": "DZone",
+      "sourceUrl": "https://feeds.dzone.com/home",
+      "summary": "Terraform Enterprise can run as a self-managed platform on Azure Kubernetes Service (AKS). Although HashiCorp provides an official Helm chart, a production deployment involves more than installing Kubernetes resources. Terraform Enterprise depends on external data services, obje…",
+      "publishedAt": "2026-12-29T19:30:00.000Z"
+    },
+    {
+      "slug": "1df80b445747f20b1d0d99b6",
+      "guid": "https://dzone.com/articles/3704724",
+      "title": "Zero-Downtime Data Migrations at Scale",
+      "link": "https://dzone.com/articles/dual-write-live-data-migration",
+      "source": "DZone",
+      "sourceUrl": "https://feeds.dzone.com/home",
+      "summary": "In the era of cloud and third-party data centers, organizations must migrate applications and data from legacy on-premises servers to the cloud. Data criticality and referential integrity can be complex, and organizations must migrate data without interrupting the current data f…",
+      "publishedAt": "2026-12-29T19:00:00.000Z"
+    },
+    {
+      "slug": "9a18073886ddb88b65f415c6",
+      "guid": "https://dzone.com/articles/3720519",
+      "title": "Your AI Agent's Autonomy Is Set by a Settings File Nobody Reviewed",
+      "link": "https://dzone.com/articles/ai-coding-agent-permissions",
+      "source": "DZone",
+      "sourceUrl": "https://feeds.dzone.com/home",
+      "summary": "Every time I log into X (Twitter) or LinkedIn, I get the vibe that everything is changing fast. The tools have changed a tremendous amount, and I am exploring these new ways of working. Ask your team who decided the coding agent can run curl, or who let it read files outside the…",
+      "publishedAt": "2026-12-29T18:30:00.000Z"
+    },
+    {
+      "slug": "54e73e0b1d476414f8d883c3",
+      "guid": "https://dzone.com/articles/3722668",
+      "title": "[Comic] Tokenmaxxing",
+      "link": "https://dzone.com/articles/comic-tokenmaxxing",
+      "source": "DZone",
+      "sourceUrl": "https://feeds.dzone.com/home",
+      "summary": "",
+      "publishedAt": "2026-12-29T18:21:11.000Z"
+    },
+    {
+      "slug": "029751a7dc34fe69edb48a40",
+      "guid": "https://dzone.com/articles/3716324",
+      "title": "Building a Rule-Driven Financial Data Pipeline in Java",
+      "link": "https://dzone.com/articles/java-excel-financial-reporting-workflow",
+      "source": "DZone",
+      "sourceUrl": "https://feeds.dzone.com/home",
+      "summary": "At month-end, the finance team needs to report total sales and show each department's contribution. Two departments send Excel files, and a database supplies the online and store transactions. Accounting also needs journal entries to record the debit and credit for each transact…",
+      "publishedAt": "2026-12-29T18:00:00.000Z"
+    },
+    {
+      "slug": "1be4801a6cf8b266f354153d",
+      "guid": "https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/",
+      "title": "Why npm Runs TypeScript 7.1 When You Pinned 7.0",
+      "link": "https://www.sitepoint.com/typescript-npm-ci-wrong-tsc-version/?utm_source=rss",
+      "source": "SitePoint",
+      "sourceUrl": "https://www.sitepoint.com/sitepoint.rss",
+      "summary": "Reproduce a TypeScript check that passes with the wrong compiler. Trace npm’s PATH, diagnose TS6046 and stop CI from silently using a global tsc. Why npm Runs TypeScript 7.1 When You Pinned 7.0 on SitePoint.",
+      "publishedAt": "2026-12-29T17:44:47.000Z"
+    },
+    {
+      "slug": "2f571c6c645e93af6157bf38",
+      "guid": "https://medium.com/p/49c58843f9bb",
+      "title": "My side project repairs itself. Build your own AI Ops.",
+      "link": "https://itnext.io/my-side-project-repairs-itself-build-your-own-ai-ops-49c58843f9bb?source=rss----5b301f10ddcd---4",
+      "source": "itnext",
+      "sourceUrl": "https://itnext.io/feed",
+      "summary": "",
+      "publishedAt": "2026-12-29T17:42:29.000Z"
+    },
+    {
+      "slug": "751410a7dfaf7667465fdd68",
+      "guid": "https://medium.com/p/f6ffbea0dad1",
+      "title": "Managing Apache Iceberg Snapshots",
+      "link": "https://itnext.io/managing-apache-iceberg-snapshots-f6ffbea0dad1?source=rss----5b301f10ddcd---4",
+      "source": "itnext",
+      "sourceUrl": "https://itnext.io/feed",
+      "summary": "",
+      "publishedAt": "2026-12-29T17:19:06.000Z"
+    },
+    {
+      "slug": "68ac2516d686d1ea639628c2",
+      "guid": "https://medium.com/p/da2adfda16ea",
+      "title": "You Hid the Column. Your AI Agent Can Still Read It",
+      "link": "https://itnext.io/column-level-security-free-text-ai-agent-microsoft-fabric-da2adfda16ea?source=rss----5b301f10ddcd---4",
+      "source": "itnext",
+      "sourceUrl": "https://itnext.io/feed",
+      "summary": "How to find hidden values in free-text columns, with a short Python check and a better table design for Microsoft Fabric Continue reading on ITNEXT »",
+      "publishedAt": "2026-12-29T17:17:27.000Z"
+    },
+    {
+      "slug": "f78dd61a1d5aff94121962b7",
+      "guid": "https://dzone.com/articles/3709761",
+      "title": "Govern an AI Agent Across a Streaming Lakehouse (Part 1)",
+      "link": "https://dzone.com/articles/aegis-mcp-gateway-lakehouse-governance",
+      "source": "DZone",
+      "sourceUrl": "https://feeds.dzone.com/home",
+      "summary": "Part 1 of 3. This part tells the story of how an AI agent wrecks a data platform, explains exactly why it happens, introduces the gateway that stops it, and then has you build the whole thing on a laptop and watch least privilege work on real Kafka, Flink, Iceberg, and Spark. Pa…",
+      "publishedAt": "2026-12-29T17:00:01.000Z"
+    },
+    {
+      "slug": "c2361da6559c370b7e9cb2fe",
+      "guid": "https://dzone.com/articles/3716024",
+      "title": "Break It Before It Breaks You: Chaos Engineering for Resilient Spring Boot Microservices",
+      "link": "https://dzone.com/articles/spring-boot-microservices-chaos-engineering",
+      "source": "DZone",
+      "sourceUrl": "https://feeds.dzone.com/home",
+      "summary": "Building Resilient Spring Boot Microservices with Chaos Engineering A Complete Implementation Guide: From Midnight Outages to Bulletproof Systems. The Night Everything Went Wrong At 2:47 AM on a Tuesday, Sarah’s phone started buzzing. As the lead engineer at a fintech startup, s…",
+      "publishedAt": "2026-12-29T16:00:01.000Z"
+    },
+    {
+      "slug": "dd4326a52b06781f020b50a2",
+      "guid": "https://github.blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "source": "Github Blog",
+      "sourceUrl": "https://github.blog/feed/",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared f…",
+      "publishedAt": "2026-12-29T16:00:00.000Z"
     },
     {
       "slug": "bfd42ef1dd5213e8ad47909b",
@@ -131,17 +351,57 @@
       "source": "KodeKloud",
       "sourceUrl": "https://kodekloud.com/blog/rss/",
       "summary": "The AWS AI Business Strategist exam (AIB-C01) explained: format, price, four domains, AWS services, a sample question and a study plan.",
-      "publishedAt": "2026-12-29T13:18:37.000Z"
+      "publishedAt": "2026-12-29T16:00:00.000Z"
     },
     {
-      "slug": "61efb45b09ba28d597270312",
-      "guid": "6b334f27f039c50001b3a326",
-      "title": "Route 53 Simplified: Records, Routing and Health Checks",
-      "link": "https://kodekloud.com/blog/amazon-route-53/",
+      "slug": "951eb355c9c91f69ca2275b9",
+      "guid": "https://www.sitepoint.com/linux-markdown-viewer/",
+      "title": "How to View Markdown Files on Linux in a Terminal, Desktop or Browser",
+      "link": "https://www.sitepoint.com/linux-markdown-viewer/?utm_source=rss",
+      "source": "SitePoint",
+      "sourceUrl": "https://www.sitepoint.com/sitepoint.rss",
+      "summary": "Open a README on Linux with Glow, VS Code or Pandoc. Compare tables, code and local images, then make a single HTML file you can read offline. How to View Markdown Files on Linux in a Terminal, Desktop or Browser on SitePoint.",
+      "publishedAt": "2026-12-29T15:41:04.000Z"
+    },
+    {
+      "slug": "ffe4fd25a91b041659476b7f",
+      "guid": "https://dzone.com/articles/3715969",
+      "title": "Memory and Knowledge in a Software Factory: The Five Levels of kōjō",
+      "link": "https://dzone.com/articles/five-levels-kojo-memory-knowledge",
+      "source": "DZone",
+      "sourceUrl": "https://feeds.dzone.com/home",
+      "summary": "Introduction Every session of a coding agent starts from zero. It doesn't know your team runs tests with a script. It does not know that errors go to stderr. It does not know what the last reviewer asked for. So it guesses, and a reviewer corrects it. The next session guesses ag…",
+      "publishedAt": "2026-12-29T15:00:00.000Z"
+    },
+    {
+      "slug": "6c3df73311ffacc167e43c29",
+      "guid": "6b334f81f039c50001b3a34f",
+      "title": "AI Concepts for DevOps Engineers: 12 Terms With Examples",
+      "link": "https://kodekloud.com/blog/ai-concepts-for-devops/",
       "source": "KodeKloud",
       "sourceUrl": "https://kodekloud.com/blog/rss/",
-      "summary": "Amazon Route 53 in simple terms: hosted zones, alias records, all nine routing policies, health checks and what each part costs per month.",
-      "publishedAt": "2026-12-29T13:18:37.000Z"
+      "summary": "Twelve AI terms explained for DevOps engineers, from tokens and context windows to agents, MCP and evals, with a practical use for each one.",
+      "publishedAt": "2026-12-29T14:30:00.000Z"
+    },
+    {
+      "slug": "5d5bbd6cc81c2d2af0079fe6",
+      "guid": "https://blog.master.dev/?p=12653",
+      "title": "The little detail that makes your website feel like an app",
+      "link": "https://blog.master.dev/the-little-detail-that-makes-your-website-feel-like-an-app/",
+      "source": "Frontend Masters",
+      "sourceUrl": "https://frontendmasters.com/blog/feed/",
+      "summary": "Nice reminder from Marina Aísa that View Transitions are a “little detail”, but perhaps the top thing that elevate an otherwise static site: When you switch screens, some elements move from one screen to the next. You can follow them with your eyes, even as they change position …",
+      "publishedAt": "2026-12-29T14:29:40.000Z"
+    },
+    {
+      "slug": "59a461f0544948c67902fadd",
+      "guid": "https://dzone.com/articles/3717145",
+      "title": "Kestra: The Open-Source Platform for Workflow Orchestration",
+      "link": "https://dzone.com/articles/kestra-open-source-platform",
+      "source": "DZone",
+      "sourceUrl": "https://feeds.dzone.com/home",
+      "summary": "Kestra is an open-source workflow orchestration platform: declarative, event-driven, language-agnostic, and licensed under Apache 2.0. It coordinates data pipelines, infrastructure automation, application workflows, and business processes on one control plane, and it governs AI …",
+      "publishedAt": "2026-12-29T14:00:01.000Z"
     },
     {
       "slug": "1d8910b05de43e7e98ee5c58",
@@ -152,26 +412,6 @@
       "sourceUrl": "https://kodekloud.com/blog/rss/",
       "summary": "Ten DNS mistakes that cost time, emails and traffic, from a long TTL to a missing dot, with real errors from a test server and the corrections.",
       "publishedAt": "2026-12-29T13:18:36.000Z"
-    },
-    {
-      "slug": "33ab5b2f38279cd88a2a8c75",
-      "guid": "6b334f84f039c50001b3a35e",
-      "title": "DevOps Security Quiz: 15 Questions With Answers",
-      "link": "https://kodekloud.com/blog/devops-security-quiz/",
-      "source": "KodeKloud",
-      "sourceUrl": "https://kodekloud.com/blog/rss/",
-      "summary": "Fifteen DevOps security questions on secrets, cloud access, pipelines, Kubernetes and AI tools, with a clear reason for each correct answer.",
-      "publishedAt": "2026-12-29T13:18:35.000Z"
-    },
-    {
-      "slug": "6c3df73311ffacc167e43c29",
-      "guid": "6b334f81f039c50001b3a34f",
-      "title": "AI Concepts for DevOps Engineers: 12 Terms With Examples",
-      "link": "https://kodekloud.com/blog/ai-concepts-for-devops/",
-      "source": "KodeKloud",
-      "sourceUrl": "https://kodekloud.com/blog/rss/",
-      "summary": "Twelve AI terms explained for DevOps engineers, from tokens and context windows to agents, MCP and evals, with a practical use for each one.",
-      "publishedAt": "2026-12-29T13:18:35.000Z"
     },
     {
       "slug": "804d103fc063984a208c5342",
@@ -202,6 +442,16 @@
       "sourceUrl": "https://www.smashingmagazine.com/feed/",
       "summary": "Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and automated accessibility testing can do, where each falls short, and why combining…",
       "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "slug": "275a8d1dbea08a3abf36a21a",
+      "guid": "https://www.sitepoint.com/maintaining-dozens-of-client-wordpress-sites-the-real-cost-of-plugin-updates/",
+      "title": "Maintaining Dozens of Client WordPress Sites: The Real Cost of Plugin Updates",
+      "link": "https://www.sitepoint.com/maintaining-dozens-of-client-wordpress-sites-the-real-cost-of-plugin-updates/?utm_source=rss",
+      "source": "SitePoint",
+      "sourceUrl": "https://www.sitepoint.com/sitepoint.rss",
+      "summary": "null Maintaining Dozens of Client WordPress Sites: The Real Cost of Plugin Updates on SitePoint.",
+      "publishedAt": "2026-12-29T07:27:56.000Z"
     },
     {
       "slug": "3432f104b9ebb0076e8c94e8",
@@ -244,6 +494,16 @@
       "publishedAt": "2026-12-28T19:00:01.000Z"
     },
     {
+      "slug": "11b4c1392f94e6d880a94c91",
+      "guid": "https://www.sitepoint.com/ai-powered-web-applications-how-to-build-smarter-features-without-sacrificing-user-experience/",
+      "title": "AI-Powered Web Applications: How to Build Smarter Features Without Sacrificing User Experience",
+      "link": "https://www.sitepoint.com/ai-powered-web-applications-how-to-build-smarter-features-without-sacrificing-user-experience/?utm_source=rss",
+      "source": "SitePoint",
+      "sourceUrl": "https://www.sitepoint.com/sitepoint.rss",
+      "summary": "null AI-Powered Web Applications: How to Build Smarter Features Without Sacrificing User Experience on SitePoint.",
+      "publishedAt": "2026-12-28T18:18:56.000Z"
+    },
+    {
       "slug": "73de061d8af24f6b439d30d3",
       "guid": "https://dzone.com/articles/3709210",
       "title": "Tricentis Tosca vs UiPath Test Cloud",
@@ -282,6 +542,16 @@
       "sourceUrl": "https://feeds.dzone.com/home",
       "summary": "We've just released a new version of our Hyperlambda Generator. Beyond going toe-to-toe with GPT-6-Luna on backend code, it has some pretty amazing traits. But first, let's discuss the evals. On Par With GPT-6-Luna We run 401 evals after each fine-tuning. Some of these aren't ev…",
       "publishedAt": "2026-12-28T17:00:01.000Z"
+    },
+    {
+      "slug": "79779c891296a0be9067b194",
+      "guid": "https://www.sitepoint.com/visily-alternative-6-tools-for-editable-ui-design/",
+      "title": "Visily Alternative: 6 Tools for Editable UI Design",
+      "link": "https://www.sitepoint.com/visily-alternative-6-tools-for-editable-ui-design/?utm_source=rss",
+      "source": "SitePoint",
+      "sourceUrl": "https://www.sitepoint.com/sitepoint.rss",
+      "summary": "null Visily Alternative: 6 Tools for Editable UI Design on SitePoint.",
+      "publishedAt": "2026-12-28T16:39:04.000Z"
     },
     {
       "slug": "2283e979047f6fdfbbc3517d",
@@ -384,6 +654,16 @@
       "publishedAt": "2026-12-28T13:23:58.000Z"
     },
     {
+      "slug": "39d2d658e5c5048a51dde4ae",
+      "guid": "https://www.sitepoint.com/how-to-let-non-developers-edit-document-templates-safely/",
+      "title": "How to Let Non-Developers Edit Document Templates Safely",
+      "link": "https://www.sitepoint.com/how-to-let-non-developers-edit-document-templates-safely/?utm_source=rss",
+      "source": "SitePoint",
+      "sourceUrl": "https://www.sitepoint.com/sitepoint.rss",
+      "summary": "null How to Let Non-Developers Edit Document Templates Safely on SitePoint.",
+      "publishedAt": "2026-12-28T13:21:27.000Z"
+    },
+    {
       "slug": "78e43d4cf37c6445c829b361",
       "guid": "https://www.sitepoint.com/remote-hybrid-or-office-how-small-dev-teams-should-decide/",
       "title": "Remote, Hybrid or Office: How Small Dev Teams Should Decide",
@@ -424,66 +704,6 @@
       "publishedAt": "2026-12-28T12:28:40.000Z"
     },
     {
-      "slug": "28f051c0373111cc77f07abd",
-      "guid": "https://medium.com/p/87639903de03",
-      "title": "Two Months, One Homelab: Kubernetes, openDesk and Automation",
-      "link": "https://itnext.io/two-months-one-homelab-kubernetes-opendesk-and-automation-87639903de03?source=rss----5b301f10ddcd---4",
-      "source": "itnext",
-      "sourceUrl": "https://itnext.io/feed",
-      "summary": "",
-      "publishedAt": "2026-12-28T12:27:59.000Z"
-    },
-    {
-      "slug": "e2ee9a119668db1240380bc6",
-      "guid": "https://medium.com/p/2f103c66bb42",
-      "title": "Apache Iceberg Performance: A Guide",
-      "link": "https://itnext.io/apache-iceberg-performance-a-guide-2f103c66bb42?source=rss----5b301f10ddcd---4",
-      "source": "itnext",
-      "sourceUrl": "https://itnext.io/feed",
-      "summary": "",
-      "publishedAt": "2026-12-28T11:27:38.000Z"
-    },
-    {
-      "slug": "afcf6191902210869452a0c1",
-      "guid": "https://medium.com/p/eda87bee369a",
-      "title": "One million sleeping agents, six nodes, 0.42 seconds to wake one",
-      "link": "https://itnext.io/one-million-sleeping-agents-six-nodes-0-42-seconds-to-wake-one-eda87bee369a?source=rss----5b301f10ddcd---4",
-      "source": "itnext",
-      "sourceUrl": "https://itnext.io/feed",
-      "summary": "",
-      "publishedAt": "2026-12-28T11:26:24.000Z"
-    },
-    {
-      "slug": "a0f17feafdde259702af3e6a",
-      "guid": "https://medium.com/p/3e6f55d05ee3",
-      "title": "Flutter: How to prevent Screenshots and Screen Recording in the Flutter App iOS & Android",
-      "link": "https://itnext.io/flutter-preventing-screenshots-and-screen-recording-in-the-app-3e6f55d05ee3?source=rss----5b301f10ddcd---4",
-      "source": "itnext",
-      "sourceUrl": "https://itnext.io/feed",
-      "summary": "Not many apps required screenshots and/or screen recordings protection but you will face a lot of articles on how to do that for Android… Continue reading on ITNEXT »",
-      "publishedAt": "2026-12-28T11:22:12.000Z"
-    },
-    {
-      "slug": "aee2fa108992a8baf1282785",
-      "guid": "https://medium.com/p/a9aa7db81dde",
-      "title": "Flutter: Built-in Theme Switching",
-      "link": "https://itnext.io/flutter-built-in-theme-switching-a9aa7db81dde?source=rss----5b301f10ddcd---4",
-      "source": "itnext",
-      "sourceUrl": "https://itnext.io/feed",
-      "summary": "Hi folks! Today I’ll show you the way to switch app themes based on system or user preferences. Continue reading on ITNEXT »",
-      "publishedAt": "2026-12-28T11:21:36.000Z"
-    },
-    {
-      "slug": "ab04c569e2ad1e46886aa266",
-      "guid": "https://medium.com/p/d72bf6eb27f9",
-      "title": "Flutter: Interactive User Guidance or how to make a hole in the layout",
-      "link": "https://itnext.io/flutter-interactive-user-guidanc-e-or-how-to-make-a-hole-in-layout-d72bf6eb27f9?source=rss----5b301f10ddcd---4",
-      "source": "itnext",
-      "sourceUrl": "https://itnext.io/feed",
-      "summary": "Hi folks! I wanna show you interesting Flutter feature. We can build an interactive user guidance using blending colors in Flutter. Continue reading on ITNEXT »",
-      "publishedAt": "2026-12-28T11:20:47.000Z"
-    },
-    {
       "slug": "1163404d986bce0dd46fb02a",
       "guid": "https://www.sitepoint.com/elevating-web-design-with-ai-generated-video-a-practical-guide-for-developers-and-creators/",
       "title": "Elevating Web Design with AI-Generated Video: A Practical Guide for Developers and Creators",
@@ -512,16 +732,6 @@
       "sourceUrl": "https://kodekloud.com/blog/rss/",
       "summary": "Claude Fable 5 safeguards explained: classifiers flag risky requests, a safer model answers instead, and Mythos 5 stays with verified orgs.",
       "publishedAt": "2026-12-28T05:36:33.000Z"
-    },
-    {
-      "slug": "4f726b18362ff8c248ceff4b",
-      "guid": "https://medium.com/p/bdf1afd1231c",
-      "title": "Human-in-the-loop with LangSmith Managed Agents: review and approve actions before they run",
-      "link": "https://itnext.io/human-in-the-loop-with-langsmith-managed-agents-review-and-approve-actions-before-they-run-bdf1afd1231c?source=rss----5b301f10ddcd---4",
-      "source": "itnext",
-      "sourceUrl": "https://itnext.io/feed",
-      "summary": "",
-      "publishedAt": "2026-12-28T00:54:05.000Z"
     },
     {
       "slug": "ff9be3f9f7410ddd190b5b2d",
@@ -654,6 +864,16 @@
       "publishedAt": "2026-12-27T18:25:04.000Z"
     },
     {
+      "slug": "35ef415fb9ac5f5d2f5c3313",
+      "guid": "https://www.sitepoint.com/understanding-browser-video-streams-how-segments-are-delivered-and-joined/",
+      "title": "Understanding Browser Video Streams: How Segments Are Delivered and Joined",
+      "link": "https://www.sitepoint.com/understanding-browser-video-streams-how-segments-are-delivered-and-joined/?utm_source=rss",
+      "source": "SitePoint",
+      "sourceUrl": "https://www.sitepoint.com/sitepoint.rss",
+      "summary": "null Understanding Browser Video Streams: How Segments Are Delivered and Joined on SitePoint.",
+      "publishedAt": "2026-12-27T18:07:09.000Z"
+    },
+    {
       "slug": "239defb8eb244722bb783221",
       "guid": "https://www.sitepoint.com/sql-count-if-conditional-aggregation-joins/",
       "title": "How to Count Paid Orders in MySQL Without Counting Them Twice",
@@ -782,226 +1002,6 @@
       "sourceUrl": "https://feeds.dzone.com/home",
       "summary": "The data streaming market changed shape in less than a year. IBM closed its acquisition of Confluent in March 2026 and retired its own Kafka products in favor of Confluent's. In August, founder Jay Kreps announced he is stepping back. CoreWeave absorbed Bufstream into its intern…",
       "publishedAt": "2026-12-25T20:00:01.000Z"
-    },
-    {
-      "slug": "2e895df2c3ecc1c9b6f4027d",
-      "guid": "https://www.sitepoint.com/converting-m4a-to-wav-audio-processing-editing-workflows-and-file-management/",
-      "title": "Converting M4A to WAV: Audio Processing, Editing Workflows, and File Management",
-      "link": "https://www.sitepoint.com/converting-m4a-to-wav-audio-processing-editing-workflows-and-file-management/?utm_source=rss",
-      "source": "SitePoint",
-      "sourceUrl": "https://www.sitepoint.com/sitepoint.rss",
-      "summary": "null Converting M4A to WAV: Audio Processing, Editing Workflows, and File Management on SitePoint.",
-      "publishedAt": "2026-12-25T19:03:07.000Z"
-    },
-    {
-      "slug": "0269c6db114607d54f5d3dcd",
-      "guid": "https://dzone.com/articles/3709101",
-      "title": "The AI Agent Harness: Where Vendor Lock-in Went After the Model Became Swappable",
-      "link": "https://dzone.com/articles/ai-agent-harness-switching-costs",
-      "source": "DZone",
-      "sourceUrl": "https://feeds.dzone.com/home",
-      "summary": "An AI agent harness is everything between the model API and the business outcome: the tool connections, the context and memory, the agent loop, the guardrails, and the runtime that executes it all. The term has been in specialist use since late 2024, and the vocabulary went main…",
-      "publishedAt": "2026-12-25T19:00:01.000Z"
-    },
-    {
-      "slug": "17d47684812e1529b86b6a87",
-      "guid": "https://dzone.com/articles/3708877",
-      "title": "When NOT To Use Stream Processing: Messaging and APIs Are Often Enough",
-      "link": "https://dzone.com/articles/when-to-skip-stream-processing",
-      "source": "DZone",
-      "sourceUrl": "https://feeds.dzone.com/home",
-      "summary": "Stream processing is one of the most valuable capabilities in modern enterprise architecture, and one of the most frequently misapplied. Knowing when not to use stream processing is the harder skill, and it is the question that rarely gets asked. Four years ago, I wrote When NOT…",
-      "publishedAt": "2026-12-25T18:00:01.000Z"
-    },
-    {
-      "slug": "7ff2085608acbd802237d3fd",
-      "guid": "https://www.sitepoint.com/tiktok-slideshows-vs-videos-which-content-format-should-you-use/",
-      "title": "TikTok Slideshows vs. Videos: Which Content Format Should You Use?",
-      "link": "https://www.sitepoint.com/tiktok-slideshows-vs-videos-which-content-format-should-you-use/?utm_source=rss",
-      "source": "SitePoint",
-      "sourceUrl": "https://www.sitepoint.com/sitepoint.rss",
-      "summary": "null TikTok Slideshows vs. Videos: Which Content Format Should You Use? on SitePoint.",
-      "publishedAt": "2026-12-25T17:21:10.000Z"
-    },
-    {
-      "slug": "bcbdfd17d8a8ff1d36beded8",
-      "guid": "https://dzone.com/articles/3709879",
-      "title": "AI-Powered FinOps Reference Architecture",
-      "link": "https://dzone.com/articles/ai-powered-finops-reference-architecture",
-      "source": "DZone",
-      "sourceUrl": "https://feeds.dzone.com/home",
-      "summary": "Introduction Traditional FinOps focuses on establishing financial visibility, accountability, and cost transparency across cloud environments. It helps enterprises understand how much they spend, identify which teams, applications, or services drive that spend, and pinpoint inef…",
-      "publishedAt": "2026-12-25T17:00:00.000Z"
-    },
-    {
-      "slug": "c4d926b3e64b7eced9fce8db",
-      "guid": "https://www.sitepoint.com/how-infographic-generators-work-templates-svg-charts-and-exporting-shareable-graphics/",
-      "title": "How Infographic Generators Work: Templates, SVG Charts and Exporting Shareable Graphics",
-      "link": "https://www.sitepoint.com/how-infographic-generators-work-templates-svg-charts-and-exporting-shareable-graphics/?utm_source=rss",
-      "source": "SitePoint",
-      "sourceUrl": "https://www.sitepoint.com/sitepoint.rss",
-      "summary": "null How Infographic Generators Work: Templates, SVG Charts and Exporting Shareable Graphics on SitePoint.",
-      "publishedAt": "2026-12-25T16:52:02.000Z"
-    },
-    {
-      "slug": "db532c2257e072748ffeed14",
-      "guid": "https://dzone.com/articles/3703543",
-      "title": "Building AI-Powered Document Processing",
-      "link": "https://dzone.com/articles/building-ai-powered-document-processing",
-      "source": "DZone",
-      "sourceUrl": "https://feeds.dzone.com/home",
-      "summary": "On a day-to-day basis, think about how many documents you come across that need to be transferred from one system to another. Uploading and storing these files is relatively straightforward, but the complexity begins the moment you start extracting meaningful information from th…",
-      "publishedAt": "2026-12-25T16:00:01.000Z"
-    },
-    {
-      "slug": "64ce7fb89cbc3b41ac6c7d01",
-      "guid": "https://dzone.com/articles/3710821",
-      "title": "Testing AI Agents With tamesu: Simulated Users, LLM Judges and a Red Team in CI",
-      "link": "https://dzone.com/articles/testing-ai-agents-with-tamesu",
-      "source": "DZone",
-      "sourceUrl": "https://feeds.dzone.com/home",
-      "summary": "Introduction Think about how your team tests its AI agent today. Someone opens the chat, types three messages, reads the answers and says \"looks good\". Then a small prompt edit ships on Friday. On Monday the agent refunds orders it must refuse. Nobody saw it, because nothing che…",
-      "publishedAt": "2026-12-25T15:00:01.000Z"
-    },
-    {
-      "slug": "f108bce96797910fcce17f6f",
-      "guid": "https://dzone.com/articles/3708627",
-      "title": "AI Agents Are Coming for DevOps, but Who Will Control Production?",
-      "link": "https://dzone.com/articles/agentic-devops-infrastructure",
-      "source": "DZone",
-      "sourceUrl": "https://feeds.dzone.com/home",
-      "summary": "For years, DevOps engineers have focused on automating infrastructure provisioning, building CI/CD pipelines, managing Kubernetes clusters and improving deployment reliability. But something fundamental is changing.",
-      "publishedAt": "2026-12-25T14:00:01.000Z"
-    },
-    {
-      "slug": "ce0a630ba9e8c56df1401fd6",
-      "guid": "https://dzone.com/articles/3709663",
-      "title": "AI Agents Have a Day-2 Problem",
-      "link": "https://dzone.com/articles/ai-agent-day-two-operations",
-      "source": "DZone",
-      "sourceUrl": "https://feeds.dzone.com/home",
-      "summary": "Platform engineers slice the life of a system into three days. Day 0 is design. Day 1 is deployment: the demo, the launch post, the applause. Day 2 is everything after. Updates, failures, drift. The long stretch where a system earns its keep or turns into a liability. AI agents …",
-      "publishedAt": "2026-12-25T13:00:01.000Z"
-    },
-    {
-      "slug": "fac9e036b04b21a7cc7b3801",
-      "guid": "https://www.sitepoint.com/what-is-spam-and-how-to-avoid-it-a-developer-s-guide-to-spotting-filtering-and-blocking-it/",
-      "title": "What Is Spam and How to Avoid It: A Developer’s Guide to Spotting, Filtering, and Blocking It",
-      "link": "https://www.sitepoint.com/what-is-spam-and-how-to-avoid-it-a-developer-s-guide-to-spotting-filtering-and-blocking-it/?utm_source=rss",
-      "source": "SitePoint",
-      "sourceUrl": "https://www.sitepoint.com/sitepoint.rss",
-      "summary": "null What Is Spam and How to Avoid It: A Developer’s Guide to Spotting, Filtering, and Blocking It on SitePoint.",
-      "publishedAt": "2026-12-25T12:33:27.000Z"
-    },
-    {
-      "slug": "f9c76a39ada91b567e069fc7",
-      "guid": "https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/",
-      "title": "6 Skills Developers Need to Build AI Agents That Survive Production",
-      "link": "https://www.sitepoint.com/6-skills-developers-need-to-build-ai-agents-that-survive-production/?utm_source=rss",
-      "source": "SitePoint",
-      "sourceUrl": "https://www.sitepoint.com/sitepoint.rss",
-      "summary": "null 6 Skills Developers Need to Build AI Agents That Survive Production on SitePoint.",
-      "publishedAt": "2026-12-25T12:05:02.000Z"
-    },
-    {
-      "slug": "cc7f71f233e2a230f0f105c7",
-      "guid": "https://www.sitepoint.com/practical-ways-ai-tools-are-changing-online-education-and-skill-development/",
-      "title": "Practical Ways AI Tools Are Changing Online Education and Skill Development",
-      "link": "https://www.sitepoint.com/practical-ways-ai-tools-are-changing-online-education-and-skill-development/?utm_source=rss",
-      "source": "SitePoint",
-      "sourceUrl": "https://www.sitepoint.com/sitepoint.rss",
-      "summary": "null Practical Ways AI Tools Are Changing Online Education and Skill Development on SitePoint.",
-      "publishedAt": "2026-12-25T05:29:50.000Z"
-    },
-    {
-      "slug": "5641aa9f7287e548540cf3cf",
-      "guid": "6ad26164861bc600014b5ab0",
-      "title": "AWS Lambda Web Functions: How They Work and When to Use Them",
-      "link": "https://kodekloud.com/blog/aws-lambda-web-functions/",
-      "source": "KodeKloud",
-      "sourceUrl": "https://kodekloud.com/blog/rss/",
-      "summary": "How AWS Lambda Web Functions run a normal HTTP server, what they cost, where the limits are, and the shared state risk to check first.",
-      "publishedAt": "2026-12-25T03:30:00.000Z"
-    },
-    {
-      "slug": "3fa1b7806da7270edfef3009",
-      "guid": "6b2cf2fa32da2600018e9f91",
-      "title": "Docker Exit Code 137: How to Find What Killed Your Container",
-      "link": "https://kodekloud.com/blog/docker-exit-code-137/",
-      "source": "KodeKloud",
-      "sourceUrl": "https://kodekloud.com/blog/rss/",
-      "summary": "Docker exit code 137 means SIGKILL. Learn who sent it, how to confirm OOMKilled with docker inspect and dmesg, and what exit 143 and 139 mean.",
-      "publishedAt": "2026-12-25T02:57:15.000Z"
-    },
-    {
-      "slug": "07047a1a147de2f2417faf3c",
-      "guid": "https://dzone.com/articles/3715965",
-      "title": "A Law-Firm Ontology and AI Agent Over Snowflake With Neo4j Virtual Graph",
-      "link": "https://dzone.com/articles/neo4j-virtual-graph-snowflake",
-      "source": "DZone",
-      "sourceUrl": "https://feeds.dzone.com/home",
-      "summary": "In a previous article, we built a law-firm ontology, a business rule, a conflicts check and an English-language agent entirely in Neo4j and briefly mentioned Virtual Graph as an option when the data must stay put. This article follows up on that comment and shows the Virtual Gra…",
-      "publishedAt": "2026-12-24T20:00:01.000Z"
-    },
-    {
-      "slug": "28e2f06c9e57edb3c7bdba54",
-      "guid": "https://dzone.com/articles/3717131",
-      "title": "Taylor Was Right About Your AI Agents",
-      "link": "https://dzone.com/articles/taylorism-ai-management",
-      "source": "DZone",
-      "sourceUrl": "https://feeds.dzone.com/home",
-      "summary": "TL;DR: Taylorism and AI If you specify your AI agents loosely and measure your people by license usage, prompt volume, and AI-generated output, you have applied Taylor’s Scientific Management to the wrong half of the system. Taylorism is based on explicit tasks, defined standard…",
-      "publishedAt": "2026-12-24T19:00:01.000Z"
-    },
-    {
-      "slug": "040b48e1048a7e41cc8c2ba8",
-      "guid": "6b2d6b175ae0025b01616f2d",
-      "title": "freeCodeCamp's Top Open Source Contributors of 2026",
-      "link": "https://www.freecodecamp.org/news/freecodecamp-s-top-open-source-contributors-of-2026/",
-      "source": "Free Code Camp - News",
-      "sourceUrl": "https://www.freecodecamp.org/news/rss",
-      "summary": "2026 has been a super productive year for the global freeCodeCamp community. As we enter our 13th year as a community, we’re firing on all cylinders. We're getting more done than ever so we can help e",
-      "publishedAt": "2026-12-24T18:57:26.000Z"
-    },
-    {
-      "slug": "dc20767bc2d5498b02effb90",
-      "guid": "https://dzone.com/articles/3715998",
-      "title": "Your Kafka Consumer Lag Alert Can't See a Dead Consumer",
-      "link": "https://dzone.com/articles/kafka-consumer-lag-alerts",
-      "source": "DZone",
-      "sourceUrl": "https://feeds.dzone.com/home",
-      "summary": "I had a Kafka consumer lag alert. It had a threshold. I assumed it would fire when the consumer fell behind. Then I tested it by pausing the consumer on purpose.",
-      "publishedAt": "2026-12-24T18:00:01.000Z"
-    },
-    {
-      "slug": "babd452adad85f284983ff6a",
-      "guid": "https://dzone.com/articles/3715999",
-      "title": "Kubernetes Service Types Explained: ClusterIP, NodePort, LoadBalancer, and Ingress",
-      "link": "https://dzone.com/articles/kubernetes-service-types-explained-clusterip-nodep",
-      "source": "DZone",
-      "sourceUrl": "https://feeds.dzone.com/home",
-      "summary": "Four Ways to Expose Workloads, and How to Pick One I learned how much Kubernetes networking matters the unglamorous way: by verifying it. For two years I ran pre-maintenance and post-maintenance health checks across more than 200 network devices, comparing baseline states agains…",
-      "publishedAt": "2026-12-24T17:00:00.000Z"
-    },
-    {
-      "slug": "00fce7ff54c0aa4ca173e7d1",
-      "guid": "https://www.sitepoint.com/how-to-write-a-technical-brief-for-an-outsourced-web-app-build/",
-      "title": "How to Write a Technical Brief for an Outsourced Web App Build",
-      "link": "https://www.sitepoint.com/how-to-write-a-technical-brief-for-an-outsourced-web-app-build/?utm_source=rss",
-      "source": "SitePoint",
-      "sourceUrl": "https://www.sitepoint.com/sitepoint.rss",
-      "summary": "null How to Write a Technical Brief for an Outsourced Web App Build on SitePoint.",
-      "publishedAt": "2026-12-24T16:44:32.000Z"
-    },
-    {
-      "slug": "5c1980f23114a49bbdb29d40",
-      "guid": "https://dzone.com/articles/3708858",
-      "title": "Why Rotating Your Master Key Doesn’t Re-Encrypt Your Data",
-      "link": "https://dzone.com/articles/encryption-key-rotation",
-      "source": "DZone",
-      "sourceUrl": "https://feeds.dzone.com/home",
-      "summary": "Almost every key manager has a rotate button, and most compliance frameworks expect you to press it on a schedule. Press it, record the date, and the audit item closes. What the button actually changed is a separate question. In a typical envelope-encryption setup, rotating the …",
-      "publishedAt": "2026-12-24T16:00:01.000Z"
     }
   ]
 }

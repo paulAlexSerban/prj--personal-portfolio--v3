@@ -1,8 +1,118 @@
 {
   "category": "javascript",
   "label": "JavaScript",
-  "fetchedAt": "2026-12-29T14:01:52.253Z",
+  "fetchedAt": "2026-12-30T13:14:20.102Z",
   "items": [
+    {
+      "slug": "17366769a1d91eefe33e7469",
+      "guid": "https://flaviocopes.com/saas-and-ai/",
+      "title": "Which SaaS products survive AI, and which ones get replaced",
+      "link": "https://flaviocopes.com/saas-and-ai/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "A common defense of SaaS is that AI-built apps stay static and break. That's true for high-stakes systems, yet thin tools are getting replaced.",
+      "publishedAt": "2026-12-30T11:00:00.000Z"
+    },
+    {
+      "slug": "5c1b78f279de1d5535588833",
+      "guid": "https://flaviocopes.com/sip-amfi/",
+      "title": "Should you disable SIP and AMFI on a Mac mini or Mac Studio for AI agents?",
+      "link": "https://flaviocopes.com/sip-amfi/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "What root, SIP and AMFI each control on an Apple silicon Mac mini or Mac Studio, and why an agent can install software but still can't click a button.",
+      "publishedAt": "2026-12-30T11:00:00.000Z"
+    },
+    {
+      "slug": "1519555b675ca46ecb3330bc",
+      "guid": "https://flaviocopes.com/mustafa-suleyman-ai-2027/",
+      "title": "What Microsoft AI's CEO predicts for 2027, and what it means for developers",
+      "link": "https://flaviocopes.com/mustafa-suleyman-ai-2027/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "Mustafa Suleyman published 15 predictions for AI in 2027, covering 100x compute jumps, KYC-gated APIs, cyberattacks, and a tax on tokens. Here is what holds up and what matters for builders.",
+      "publishedAt": "2026-12-30T10:00:00.000Z"
+    },
+    {
+      "slug": "76ce884a6bdba15a01bde1de",
+      "guid": "https://flaviocopes.com/end-of-software-gatekeeping/",
+      "title": "The end of gatekeeping in software",
+      "link": "https://flaviocopes.com/end-of-software-gatekeeping/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "You can now describe an iPhone app from your phone and test it in minutes. Making software is finally dropping its entry wall, and that's great news.",
+      "publishedAt": "2026-12-30T08:00:00.000Z"
+    },
+    {
+      "slug": "1cde561ee7a430ba3c585932",
+      "guid": "https://flaviocopes.com/sandbox-picker/",
+      "title": "AI agent sandbox picker: compare isolation layers and idle-time cost",
+      "link": "https://flaviocopes.com/sandbox-picker/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "Match an AI agent sandbox to your workload, simulate how LLM wait time changes your bill, and compare Firecracker, gVisor, and container providers.",
+      "publishedAt": "2026-12-30T08:00:00.000Z"
+    },
+    {
+      "slug": "e0ccdf4511082903ad91cf8d",
+      "guid": "https://flaviocopes.com/taking-initiative/",
+      "title": "Why bosses ask for initiative and then hate the result",
+      "link": "https://flaviocopes.com/taking-initiative/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "Leaders keep asking developers to take more ownership with AI, then reject what they build because their unwritten product taste gets in the way.",
+      "publishedAt": "2026-12-30T08:00:00.000Z"
+    },
+    {
+      "slug": "c41498e6696b3d4869aef42f",
+      "guid": "https://flaviocopes.com/tart/",
+      "title": "How to give a coding agent its own Mac with Tart",
+      "link": "https://flaviocopes.com/tart/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "Run Claude Code in a disposable macOS virtual machine on Apple silicon, bring the changes back as a Git patch and start fresh for the next task.",
+      "publishedAt": "2026-12-30T08:00:00.000Z"
+    },
+    {
+      "slug": "23eae77bee03cb3051aa558c",
+      "guid": "https://flaviocopes.com/coding-for-nobody/",
+      "title": "Would you still write software if nobody ever saw it?",
+      "link": "https://flaviocopes.com/coding-for-nobody/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "When every side project turns into a portfolio piece, a blog post, or a product, it gets hard to remember what it feels like to code just for yourself.",
+      "publishedAt": "2026-12-29T16:00:00.000Z"
+    },
+    {
+      "slug": "c48943c6d09c2ed0d370dec5",
+      "guid": "https://flaviocopes.com/who-picked-the-database/",
+      "title": "Who picked the database for your last project?",
+      "link": "https://flaviocopes.com/who-picked-the-database/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "A coding agent can pick a database before you ever type the word. Once the app works, that default becomes hard to replace.",
+      "publishedAt": "2026-12-29T16:00:00.000Z"
+    },
+    {
+      "slug": "7d8ff6e861287e4f7fb3debe",
+      "guid": "https://flaviocopes.com/gemini-docs-mcp-skills/",
+      "title": "How to set up Gemini API Docs MCP and Agent Skills",
+      "link": "https://flaviocopes.com/gemini-docs-mcp-skills/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "Connect coding agents to live Gemini API documentation and SDK rules with the Gemini Docs MCP server, official Agent Skills, and Markdown docs.",
+      "publishedAt": "2026-12-29T14:00:00.000Z"
+    },
+    {
+      "slug": "385dd0ce6dd9551ed24f826f",
+      "guid": "https://flaviocopes.com/voidzero-perf-playbook/",
+      "title": "VoidZero's 44 prompts and how we give tips to coding agents now",
+      "link": "https://flaviocopes.com/voidzero-perf-playbook/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "VoidZero published 44 prompts to upgrade JavaScript tooling with a coding agent. A look at how the prompts are built, what they guard against, and why dev tips now target agents.",
+      "publishedAt": "2026-12-29T14:00:00.000Z"
+    },
     {
       "slug": "e5cc034e4b224e3c68fdc6c9",
       "guid": "https://flaviocopes.com/control-your-mac-from-anywhere/",
@@ -192,116 +302,6 @@
       "sourceUrl": "https://flaviocopes.com/rss.xml",
       "summary": "How Antigravity Apps deploys full-stack web apps to Google Cloud Run from Remote Agents, what the 10-app Starter Tier includes, and the account and domain catches to know first.",
       "publishedAt": "2026-12-27T08:50:00.000Z"
-    },
-    {
-      "slug": "5527ffba9d25b219cb1b6cf0",
-      "guid": "https://flaviocopes.com/tech-twitter/",
-      "title": "Your customers are probably not on tech Twitter",
-      "link": "https://flaviocopes.com/tech-twitter/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "On X it sounds like SaaS is already over and everyone runs ten cloud agents. Outside that feed, most businesses are still running regular software.",
-      "publishedAt": "2026-12-27T08:00:00.000Z"
-    },
-    {
-      "slug": "4f58afe358095f227bc8446f",
-      "guid": "https://flaviocopes.com/testing-ci-cd/",
-      "title": "Testing, debugging, and CI/CD: the complete guide",
-      "link": "https://flaviocopes.com/testing-ci-cd/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "The complete practical guide to testing, debugging, and CI/CD: Node.js built-in test runner, integration tests without flakiness, git bisect, systematic debugging, and secure GitHub Actions pipelines.",
-      "publishedAt": "2026-12-27T08:00:00.000Z"
-    },
-    {
-      "slug": "944bfb32a1e45e098d1510ce",
-      "guid": "https://flaviocopes.com/amp-skills/",
-      "title": "How to sync your local Agent Skills to Amp Orbs",
-      "link": "https://flaviocopes.com/amp-skills/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "Sync local SKILL.md folders to Amp's hosted Personal Skills repository automatically with a small Git script and cron, so every fresh Orb loads your skills.",
-      "publishedAt": "2026-12-26T16:00:00.000Z"
-    },
-    {
-      "slug": "eff23bb141bd1773d067e27c",
-      "guid": "https://flaviocopes.com/big-tech-ai-regulation/",
-      "title": "Why big tech pushes for strict AI regulation",
-      "link": "https://flaviocopes.com/big-tech-ai-regulation/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "When big tech incumbents suddenly champion strict AI safety rules against open-weight models, an old Prohibition mental model explains what is really going on.",
-      "publishedAt": "2026-12-26T16:00:00.000Z"
-    },
-    {
-      "slug": "f4e555ce134286b2d703f1c6",
-      "guid": "https://flaviocopes.com/little-programming-languages/",
-      "title": "I think a lot of us will invent our own little programming languages",
-      "link": "https://flaviocopes.com/little-programming-languages/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "The more I use coding agents, the more I like the idea of a language designed for one person working on one project.",
-      "publishedAt": "2026-12-26T16:00:00.000Z"
-    },
-    {
-      "slug": "3e2d873f4517d4b05e4f5250",
-      "guid": "https://flaviocopes.com/claude-3d-builds/",
-      "title": "A deep dive into Claude 3D Builds",
-      "link": "https://flaviocopes.com/claude-3d-builds/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "Claude 3D Builds lets you design, simulate, and export 3D-printable objects in chat. Learn how it works, its export catches, and how it compares to SolidCraft.",
-      "publishedAt": "2026-12-26T14:00:00.000Z"
-    },
-    {
-      "slug": "4d2f7d46f6ed67f40a746882",
-      "guid": "https://flaviocopes.com/electric-sheep-ai/",
-      "title": "How a 1968 book got end-of-2026 AI right",
-      "link": "https://flaviocopes.com/electric-sheep-ai/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "Philip K. Dick wrote Do Androids Dream of Electric Sheep? in 1968, and its ideas about kipple, mood machines, empathy tests, and electric animals describe the 2026 AI revolution surprisingly well.",
-      "publishedAt": "2026-12-26T14:00:00.000Z"
-    },
-    {
-      "slug": "988e77a79e17c01ceee63a76",
-      "guid": "https://flaviocopes.com/claude-widgets/",
-      "title": "10 widgets I’d put on my phone with Claude",
-      "link": "https://flaviocopes.com/claude-widgets/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "Claude can now make Home Screen widgets for iOS and Android. Here are 10 prompts to try, from finding an hour to code to remembering where you parked.",
-      "publishedAt": "2026-12-26T11:00:00.000Z"
-    },
-    {
-      "slug": "48ac18d0d543461d5bb047b5",
-      "guid": "https://flaviocopes.com/keep-some-friction/",
-      "title": "Don't remove all the friction",
-      "link": "https://flaviocopes.com/keep-some-friction/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "When AI hands you the right answer in two seconds, your brain stops burning calories. Why keeping some healthy friction matters for learning and for raising kids.",
-      "publishedAt": "2026-12-26T11:00:00.000Z"
-    },
-    {
-      "slug": "c271775ec134bc1a1e26e7b7",
-      "guid": "https://flaviocopes.com/databases/",
-      "title": "Databases for web apps: PostgreSQL, SQLite, Drizzle, and Supabase",
-      "link": "https://flaviocopes.com/databases/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "The complete guide to web databases: choosing SQLite vs PostgreSQL vs Supabase, WAL mode, EXPLAIN ANALYZE indexing benchmarks, Drizzle ORM migrations, Row Level Security, and backups.",
-      "publishedAt": "2026-12-26T08:00:00.000Z"
-    },
-    {
-      "slug": "8af2409bfa438008027dfd32",
-      "guid": "https://flaviocopes.com/jensen-huang-nvidia-open-models/",
-      "title": "What Jensen Huang said about open models, AI harnesses, and Nvidia's next chapter",
-      "link": "https://flaviocopes.com/jensen-huang-nvidia-open-models/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "Jensen Huang went on No Priors to lay out Nvidia's five open model families, why AI is the model plus its harness and tools, why cybersecurity needs free open models, and how Nvidia plans to rent chips.",
-      "publishedAt": "2026-12-26T08:00:00.000Z"
     },
     {
       "slug": "636e068e8f8057793e1217ae",
