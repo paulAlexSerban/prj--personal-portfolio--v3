@@ -1,8 +1,98 @@
 {
   "category": "javascript",
   "label": "JavaScript",
-  "fetchedAt": "2026-12-30T13:14:20.102Z",
+  "fetchedAt": "2026-12-31T13:31:40.582Z",
   "items": [
+    {
+      "slug": "dee7933f6fe71e2aba38f698",
+      "guid": "https://flaviocopes.com/developer-tool-backlash/",
+      "title": "Why developer tools lose goodwill (and how to handle the backlash)",
+      "link": "https://flaviocopes.com/developer-tool-backlash/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "Every popular developer tool eventually loses its honeymoon phase. Why going defensive makes it worse, and why replying with fixes and real numbers still works.",
+      "publishedAt": "2026-12-31T11:00:00.000Z"
+    },
+    {
+      "slug": "2c84c588c3156c404c729022",
+      "guid": "https://flaviocopes.com/how-to-write-an-app-brief/",
+      "title": "How to write an app brief you can test",
+      "link": "https://flaviocopes.com/how-to-write-an-app-brief/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "Turn an idea into a small app you can demo. Work through a photo gallery, write a brief for a coding agent, and test the result from both sides.",
+      "publishedAt": "2026-12-31T11:00:00.000Z"
+    },
+    {
+      "slug": "8fae15229ccc115fccb82add",
+      "guid": "https://flaviocopes.com/feature-tests/",
+      "title": "Which unit tests are worth keeping when agents rewrite code",
+      "link": "https://flaviocopes.com/feature-tests/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "When coding agents can rewrite your internals in minutes, mock-heavy unit tests get in the way while feature tests and pure-logic tests still earn their keep.",
+      "publishedAt": "2026-12-31T08:00:00.000Z"
+    },
+    {
+      "slug": "a7cce2230f8984f9e1e1e973",
+      "guid": "https://flaviocopes.com/finder-keyboard-shortcuts/",
+      "title": "Mac Finder keyboard shortcuts cheat sheet",
+      "link": "https://flaviocopes.com/finder-keyboard-shortcuts/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "Jump to Downloads, open a folder by typing its path, copy a file’s full path and move files with the keyboard in Finder.",
+      "publishedAt": "2026-12-31T08:00:00.000Z"
+    },
+    {
+      "slug": "a91f19e10b00b6f1200dff9d",
+      "guid": "https://flaviocopes.com/what-expired-in-2026/",
+      "title": "What developer advice expired in 2026, and what I'm keeping for 2027",
+      "link": "https://flaviocopes.com/what-expired-in-2026/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "Lee Robinson says most advice on building and marketing developer products older than six months is already outdated. Looking back at 2026, here is what aged badly and what still holds going into 2027.",
+      "publishedAt": "2026-12-31T08:00:00.000Z"
+    },
+    {
+      "slug": "1a275fd2bd4a0463107daefd",
+      "guid": "https://flaviocopes.com/ai-failures/",
+      "title": "Keep a list of things AI was terrible at",
+      "link": "https://flaviocopes.com/ai-failures/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "Three attempts to edit a SQLite article came back empty because of a setting I picked myself. Save the setup alongside the failure so your next test counts.",
+      "publishedAt": "2026-12-30T16:00:00.000Z"
+    },
+    {
+      "slug": "e114a8b2109e94c84a81f9f8",
+      "guid": "https://flaviocopes.com/cynicism-is-the-safe-take/",
+      "title": "Cynicism is the safe take",
+      "link": "https://flaviocopes.com/cynicism-is-the-safe-take/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "Sounding pessimistic about AI makes you look smart online with almost zero risk. Earnest optimism is harder, and you cannot win people over with essays alone.",
+      "publishedAt": "2026-12-30T16:00:00.000Z"
+    },
+    {
+      "slug": "92f7a5a3ab68482d5cd26243",
+      "guid": "https://flaviocopes.com/ai-workflow-audit/",
+      "title": "How to audit your AI workflow with Satya Nadella's essay",
+      "link": "https://flaviocopes.com/ai-workflow-audit/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "Why AI subscriptions leave most people in busywork, the two ideas in Satya Nadella's essay that matter, and a 5-question workflow audit before 2027.",
+      "publishedAt": "2026-12-30T14:00:00.000Z"
+    },
+    {
+      "slug": "e41b8bb89271fa683dfc1e3d",
+      "guid": "https://flaviocopes.com/research-visuals/",
+      "title": "Testing Google's research-visuals agent skill",
+      "link": "https://flaviocopes.com/research-visuals/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "I installed Google DeepMind's open-source research-visuals agent skill and tested its three visual paths: 2x HTML/SVG charts, transparent Nano Banana 3 cutaways with HTML labels, and direct maps.",
+      "publishedAt": "2026-12-30T14:00:00.000Z"
+    },
     {
       "slug": "17366769a1d91eefe33e7469",
       "guid": "https://flaviocopes.com/saas-and-ai/",
@@ -212,96 +302,6 @@
       "sourceUrl": "https://flaviocopes.com/rss.xml",
       "summary": "Two years ago, an AI finishing a software task without supervision sounded like science fiction. Today we shrug, move the goalpost, and complain when it takes forty seconds.",
       "publishedAt": "2026-12-28T11:00:00.000Z"
-    },
-    {
-      "slug": "892996f5be683fefe9dea3b7",
-      "guid": "https://flaviocopes.com/issues-only/",
-      "title": "Why open source repos are closing pull requests",
-      "link": "https://flaviocopes.com/issues-only/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "Some open source maintainers are turning off pull requests and only accepting issues. When AI makes patches free, clear bug reports matter more than drive-by diffs.",
-      "publishedAt": "2026-12-28T08:00:00.000Z"
-    },
-    {
-      "slug": "538d98f19925d2735cb81db7",
-      "guid": "https://flaviocopes.com/pocketdive/",
-      "title": "How to control your Mac by voice from your iPhone with Pocketdive",
-      "link": "https://flaviocopes.com/pocketdive/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "Pair your iPhone with your Mac, talk to ChatGPT Skydive and use the phone camera to find the manual for your printer.",
-      "publishedAt": "2026-12-28T08:00:00.000Z"
-    },
-    {
-      "slug": "362e1dfd586a4934273b4616",
-      "guid": "https://flaviocopes.com/less-ai/",
-      "title": "My favorite part of automating something with AI is taking the AI out",
-      "link": "https://flaviocopes.com/less-ai/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "I used to give an agent access to my email to screen new senders. These days the model has a much smaller job.",
-      "publishedAt": "2026-12-27T16:00:00.000Z"
-    },
-    {
-      "slug": "1e8db52d3de54ebbd39bcbfc",
-      "guid": "https://flaviocopes.com/programming-curiosity/",
-      "title": "I think AI made curiosity a lot more important for developers",
-      "link": "https://flaviocopes.com/programming-curiosity/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "When AI handles setup and boilerplate for you, you stop bumping into small surprises by accident. Curiosity is how you still learn how things work.",
-      "publishedAt": "2026-12-27T16:00:00.000Z"
-    },
-    {
-      "slug": "5d47da364d233eb539ce0a86",
-      "guid": "https://flaviocopes.com/google-ai-studio-build/",
-      "title": "Google AI Studio Build: 50 million apps and how it fits with coding agents",
-      "link": "https://flaviocopes.com/google-ai-studio-build/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "What 50 million apps in Google AI Studio Build means for browser app builders, how to build, export, and deploy an app with it, and when to switch to Antigravity or Claude Code.",
-      "publishedAt": "2026-12-27T14:00:00.000Z"
-    },
-    {
-      "slug": "fac0a03e026fe48f4bc76dd9",
-      "guid": "https://flaviocopes.com/openai-sound-generation/",
-      "title": "OpenAI sound generation in ChatGPT and Codex",
-      "link": "https://flaviocopes.com/openai-sound-generation/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "OpenAI added native stereo sound generation to ChatGPT and Codex. I tested it in the Codex CLI, checked the 48 kHz WAV output, and looked at its limits.",
-      "publishedAt": "2026-12-27T14:00:00.000Z"
-    },
-    {
-      "slug": "1673b7c68fc257caa25c1919",
-      "guid": "https://flaviocopes.com/honest-ai-optimism/",
-      "title": "Honest optimism about AI admits the downsides",
-      "link": "https://flaviocopes.com/honest-ai-optimism/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "Pretending AI will not disrupt jobs is dishonest, and panicking about sci-fi extinction wastes time. We need an honest middle ground.",
-      "publishedAt": "2026-12-27T11:00:00.000Z"
-    },
-    {
-      "slug": "715ba3c1d93e8ee7c8f54e07",
-      "guid": "https://flaviocopes.com/kindle-epub-agent/",
-      "title": "How to build an AI agent that sends daily EPUBs to your Kindle",
-      "link": "https://flaviocopes.com/kindle-epub-agent/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "Architecture for an AI agent that collects engineering articles, compiles them into a clean EPUB with images and chapters, and emails them directly to your Kindle every morning.",
-      "publishedAt": "2026-12-27T11:00:00.000Z"
-    },
-    {
-      "slug": "656676dd04c0734d68412b33",
-      "guid": "https://flaviocopes.com/antigravity-apps/",
-      "title": "Google Antigravity Apps: free Cloud Run hosting, setup, and limits",
-      "link": "https://flaviocopes.com/antigravity-apps/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "How Antigravity Apps deploys full-stack web apps to Google Cloud Run from Remote Agents, what the 10-app Starter Tier includes, and the account and domain catches to know first.",
-      "publishedAt": "2026-12-27T08:50:00.000Z"
     },
     {
       "slug": "636e068e8f8057793e1217ae",
