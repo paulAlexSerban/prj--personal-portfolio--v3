@@ -1,8 +1,58 @@
 {
   "category": "javascript",
   "label": "JavaScript",
-  "fetchedAt": "2027-01-01T14:00:23.473Z",
+  "fetchedAt": "2027-01-02T12:41:32.706Z",
   "items": [
+    {
+      "slug": "474e42ea8c93cc1a834ee2be",
+      "guid": "https://flaviocopes.com/mac-mini-reboot-lockout/",
+      "title": "Why restarting a remote Mac mini locks you out (and how to prevent it)",
+      "link": "https://flaviocopes.com/mac-mini-reboot-lockout/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "Why rebooting a headless Mac mini while traveling locks you out, and how to prevent it with fdesetup authrestart, Tailscale key expiry, and a launchd watchdog.",
+      "publishedAt": "2027-01-02T11:00:00.000Z"
+    },
+    {
+      "slug": "1b4600b7a9a0fea789aac38a",
+      "guid": "https://flaviocopes.com/pi-cheat-sheet/",
+      "title": "Pi commands and keyboard shortcuts cheat sheet",
+      "link": "https://flaviocopes.com/pi-cheat-sheet/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "Scannable Pi 1.12 cheat sheet with TUI shortcuts, /tree navigation keys, slash commands, CLI flags, MCP codemode commands, config paths, and a 2-page PDF.",
+      "publishedAt": "2027-01-02T08:50:00.000Z"
+    },
+    {
+      "slug": "6a1ccfcb46523af3c5335025",
+      "guid": "https://flaviocopes.com/throwing-code-away/",
+      "title": "When throwing code away stops hurting",
+      "link": "https://flaviocopes.com/throwing-code-away/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "Closing a pull request used to hurt when it represented days of work. Now that AI makes drafts cheap, saying no is easier and software stays cleaner.",
+      "publishedAt": "2027-01-02T08:00:00.000Z"
+    },
+    {
+      "slug": "555921723a93e6f4934661f6",
+      "guid": "https://flaviocopes.com/skip-tests-before-merge/",
+      "title": "Should you stop running your full test suite before merging to main?",
+      "link": "https://flaviocopes.com/skip-tests-before-merge/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "Skipping slow end-to-end tests before merging and relying on fast rollbacks speeds up teams. Here is where that works, and where coding agents change the math.",
+      "publishedAt": "2027-01-01T16:00:00.000Z"
+    },
+    {
+      "slug": "d79cbe26ba5e18ff45f3ae65",
+      "guid": "https://flaviocopes.com/chatgpt-subscription-personal-tools/",
+      "title": "How to build personal tools on your ChatGPT subscription",
+      "link": "https://flaviocopes.com/chatgpt-subscription-personal-tools/",
+      "source": "Flavio Copes",
+      "sourceUrl": "https://flaviocopes.com/rss.xml",
+      "summary": "Four official ways to run personal scripts and tools on ChatGPT Plus or Pro using API credits, Sign in with ChatGPT, Codex CLI or SDK, and Sites or MCP.",
+      "publishedAt": "2027-01-01T14:00:00.000Z"
+    },
     {
       "slug": "77d1723247f32b5ec07f87f3",
       "guid": "https://flaviocopes.com/hand-writing-code-past-tense/",
@@ -20,7 +70,7 @@
       "link": "https://flaviocopes.com/optimize-mac-for-agents/",
       "source": "Flavio Copes",
       "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "I tested the viral macOS optimization checklists on a 48 GB M4 Pro running parallel coding agents, separated real wins from folklore, and measured the bottlenecks those threads missed.",
+      "summary": "I tested viral macOS checklists on a 48 GB M4 Pro running parallel coding agents, separating real wins from folklore and measuring the missed bottlenecks.",
       "publishedAt": "2027-01-01T11:00:00.000Z"
     },
     {
@@ -70,7 +120,7 @@
       "link": "https://flaviocopes.com/gemini-file-slicing/",
       "source": "Flavio Copes",
       "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "Slice PDFs, Office files, spreadsheets, audio, and video server-side in the Gemini Interactions API so you only pay tokens for the pages, cells, and layers you read.",
+      "summary": "Slice PDFs, Office docs, spreadsheets, audio, and video server-side in the Gemini Interactions API so you only pay tokens for pages and cells you read.",
       "publishedAt": "2026-12-31T14:00:00.000Z"
     },
     {
@@ -130,7 +180,7 @@
       "link": "https://flaviocopes.com/what-expired-in-2026/",
       "source": "Flavio Copes",
       "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "Lee Robinson says most advice on building and marketing developer products older than six months is already outdated. Looking back at 2026, here is what aged badly and what still holds going into 2027.",
+      "summary": "Lee Robinson says developer-product advice older than six months is outdated. Looking back at 2026, here's what expired and what I'm keeping for 2027.",
       "publishedAt": "2026-12-31T08:00:00.000Z"
     },
     {
@@ -170,7 +220,7 @@
       "link": "https://flaviocopes.com/research-visuals/",
       "source": "Flavio Copes",
       "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "I installed Google DeepMind's open-source research-visuals agent skill and tested its three visual paths: 2x HTML/SVG charts, transparent Nano Banana 3 cutaways with HTML labels, and direct maps.",
+      "summary": "I tested Google DeepMind's open-source research-visuals skill across HTML/SVG charts, transparent Nano Banana 3 cutaways with HTML labels, and maps.",
       "publishedAt": "2026-12-30T14:00:00.000Z"
     },
     {
@@ -200,7 +250,7 @@
       "link": "https://flaviocopes.com/mustafa-suleyman-ai-2027/",
       "source": "Flavio Copes",
       "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "Mustafa Suleyman published 15 predictions for AI in 2027, covering 100x compute jumps, KYC-gated APIs, cyberattacks, and a tax on tokens. Here is what holds up and what matters for builders.",
+      "summary": "Mustafa Suleyman's 15 AI predictions for 2027 cover 100x compute jumps, KYC-gated APIs, cyber risks, and token taxes. What holds up for developers.",
       "publishedAt": "2026-12-30T10:00:00.000Z"
     },
     {
@@ -252,56 +302,6 @@
       "sourceUrl": "https://flaviocopes.com/rss.xml",
       "summary": "When every side project turns into a portfolio piece, a blog post, or a product, it gets hard to remember what it feels like to code just for yourself.",
       "publishedAt": "2026-12-29T16:00:00.000Z"
-    },
-    {
-      "slug": "c48943c6d09c2ed0d370dec5",
-      "guid": "https://flaviocopes.com/who-picked-the-database/",
-      "title": "Who picked the database for your last project?",
-      "link": "https://flaviocopes.com/who-picked-the-database/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "A coding agent can pick a database before you ever type the word. Once the app works, that default becomes hard to replace.",
-      "publishedAt": "2026-12-29T16:00:00.000Z"
-    },
-    {
-      "slug": "7d8ff6e861287e4f7fb3debe",
-      "guid": "https://flaviocopes.com/gemini-docs-mcp-skills/",
-      "title": "How to set up Gemini API Docs MCP and Agent Skills",
-      "link": "https://flaviocopes.com/gemini-docs-mcp-skills/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "Connect coding agents to live Gemini API documentation and SDK rules with the Gemini Docs MCP server, official Agent Skills, and Markdown docs.",
-      "publishedAt": "2026-12-29T14:00:00.000Z"
-    },
-    {
-      "slug": "385dd0ce6dd9551ed24f826f",
-      "guid": "https://flaviocopes.com/voidzero-perf-playbook/",
-      "title": "VoidZero's 44 prompts and how we give tips to coding agents now",
-      "link": "https://flaviocopes.com/voidzero-perf-playbook/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "VoidZero published 44 prompts to upgrade JavaScript tooling with a coding agent. A look at how the prompts are built, what they guard against, and why dev tips now target agents.",
-      "publishedAt": "2026-12-29T14:00:00.000Z"
-    },
-    {
-      "slug": "e5cc034e4b224e3c68fdc6c9",
-      "guid": "https://flaviocopes.com/control-your-mac-from-anywhere/",
-      "title": "How to control your Mac from anywhere",
-      "link": "https://flaviocopes.com/control-your-mac-from-anywhere/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "All the practical ways to access and control a Mac remotely from another Mac, iPhone, iPad, Windows PC, or browser. Covers Apple Screen Sharing, Screens 5, Jump Desktop, RustDesk, Parsec, indie Tailscale apps, SSH, and hardware IP-KVMs.",
-      "publishedAt": "2026-12-29T11:00:00.000Z"
-    },
-    {
-      "slug": "bc181c95701e4cd8e26b016a",
-      "guid": "https://flaviocopes.com/inventors-bad-predictions/",
-      "title": "Why the people building a technology are bad at predicting its future",
-      "link": "https://flaviocopes.com/inventors-bad-predictions/",
-      "source": "Flavio Copes",
-      "sourceUrl": "https://flaviocopes.com/rss.xml",
-      "summary": "We treat tech founders and investors like prophets. History shows that inventing a breakthrough has almost nothing to do with predicting how society will use it.",
-      "publishedAt": "2026-12-29T11:00:00.000Z"
     },
     {
       "slug": "636e068e8f8057793e1217ae",
